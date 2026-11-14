@@ -65,8 +65,8 @@
 <p>Pocket LLMG is a fully on-device AI chat app for iPhone. The language model runs on your own hardware: no account, no sign-in, no cloud service, and nothing about your conversations leaves your device. This page explains how to use the app, what its limits are, and how to fix common problems.</p>
 
 <table class="meta">
-  <tr><th>Version documented</th><td>1.3.7 (build 2)</td></tr>
-  <tr><th>Last updated</th><td>November 12, 2026</td></tr>
+  <tr><th>Version documented</th><td>1.4 (build 1)</td></tr>
+  <tr><th>Last updated</th><td>November 16, 2026</td></tr>
   <tr><th>Platform</th><td>iPhone, iOS 26.0 or later</td></tr>
   <tr><th>Model</th><td>Gemma 4 E2B Instruct (text-only, 4-bit) &mdash; about 2.5&nbsp;GiB, downloaded once</td></tr>
   <tr><th>Internet needed</th><td>Only for the first model download. Fully offline afterwards.</td></tr>
@@ -80,6 +80,7 @@
     <li><a href="#start-en">Getting started</a></li>
     <li><a href="#menus-en">The on-screen menus</a></li>
     <li><a href="#features-en">Features</a></li>
+    <li><a href="#assistant-en">Working with Pocket Assistant</a></li>
     <li><a href="#memory-en">How the conversation and its limits work</a></li>
     <li><a href="#trouble-en">Troubleshooting</a></li>
     <li><a href="#faq-en">Frequently asked questions</a></li>
@@ -99,7 +100,7 @@
 
 <h3>Model menu (bottom of the screen)</h3>
 <ul>
-  <li><strong>Model name</strong> &mdash; shows the currently installed model. Version 1.3.7 supports a single model, so there is nothing to switch between.</li>
+  <li><strong>Model name</strong> &mdash; shows the currently installed model. Version 1.4 supports a single model, so there is nothing to switch between.</li>
   <li><strong>Delete &lt;model&gt;</strong> &mdash; deletes the downloaded model files and that model&rsquo;s saved chat history, freeing about 2.5&nbsp;GiB. You will be asked to re-download the next time you want to chat.</li>
   <li><strong>HF Source</strong> &mdash; chooses where model files are downloaded from: <code>hf-mirror.com</code> (default) or <code>huggingface.co</code>. If a download is slow or fails, try the other source.</li>
 </ul>
@@ -109,6 +110,7 @@
   <li><strong>Export&hellip;</strong> &mdash; saves the current conversation as a Markdown (<code>.md</code>) file; on iPhone you choose the destination in the Files app.</li>
   <li><strong>Storage</strong> &mdash; shows how much space the app and its model use, and lets you reclaim space left behind by failed or interrupted downloads; it also holds <em>Clear Chat</em> (the same action as the trash button at the top right), which erases the current conversation and its saved history. The model in use is never removed.</li>
   <li><strong>About</strong> &mdash; version information and a link to the <a href="index.html">Privacy Policy</a>.</li>
+  <li><strong>Send chat to Pocket Assistant</strong> &mdash; copies the current conversation into Pocket Assistant as a note and opens that app. Useful when a chat turned into something you want to keep as a record. Disabled while a reply is being generated.</li>
   <li><strong>Tools calling</strong> &mdash; off by default; see below.</li>
   <li><strong>Thinking</strong> &mdash; off by default; see below.</li>
 </ul>
@@ -132,6 +134,17 @@
   <p><strong>Two toggles you may want to combine:</strong> leave <em>Tools calling</em> on if you ask questions with numbers, and leave <em>Thinking</em> off unless you specifically want the model to reason step by step. Both are independent.</p>
 </div>
 
+<h2 id="assistant-en">Working with Pocket Assistant</h2>
+
+<p>Pocket LLMG can work with <strong>Pocket Assistant</strong>, a separate notes app from the same developer. Both directions are optional and completely local &mdash; nothing is uploaded, and nothing happens unless you ask for it.</p>
+
+<h3>Answering a question from Pocket Assistant</h3>
+<p>When you pick Pocket LLMG as the assistant&rsquo;s provider and send a message there, Pocket Assistant opens this app with the question. You will see a short &ldquo;Generating a reply&hellip;&rdquo; screen instead of your own chat; when the reply is ready it is handed back automatically and Pocket Assistant stores the result as tasks, notes, expenses, events, people and ideas. Your conversation here is left untouched: the request is answered on a scratch copy. If the model is not loaded, or this app is busy with a reply of your own, the assistant is told so and shows a Retry &mdash; you never have to guess why nothing came back. Turning the phone&rsquo;s screen off, or leaving the app, cancels the request.</p>
+
+<h3>Sending a conversation to Pocket Assistant</h3>
+<p>Choose <em>&hellip;</em> &rarr; <em>Send chat to Pocket Assistant</em> to copy the current conversation, as a note, into the assistant&rsquo;s records. The transcript is shortened from the beginning if the chat is very long, so the most recent turns are always kept. The note arrives as an item you can edit or delete like any other record.</p>
+
+<p>Both features need the two apps installed on the same iPhone and an App Group they share; no other app can read those files. See &sect;3.1 of the <a href="index.html">Privacy Policy</a> for the details.</p>
 <h2 id="memory-en">How the conversation and its limits work</h2>
 
 <p>Pocket LLMG runs a small 4-bit model that must fit in your iPhone&rsquo;s memory, so it deliberately keeps very little context. Understanding this explains most surprising behaviour:</p>
@@ -232,13 +245,13 @@
 
 <ul>
   <li>your iPhone model and iOS version;</li>
-  <li>the app version, shown in <em>&hellip;</em> &rarr; <em>About</em> (the supported version is 1.3.7, build 2);</li>
+  <li>the app version, shown in <em>&hellip;</em> &rarr; <em>About</em> (the supported version is 1.4, build 1);</li>
   <li>what you asked the model to do, and whether <em>Tools calling</em> or <em>Thinking</em> was enabled;</li>
   <li>the steps that reproduce the problem, and any message you saw on screen.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.3.7 (build 2) &middot; Help &amp; Support &middot; Last updated November 12, 2026<br>
+  <p>Pocket LLMG 1.4 (build 1) &middot; Help &amp; Support &middot; Last updated November 16, 2026<br>
   See also: <a href="index.html">Privacy Policy</a></p>
 </footer>
 
@@ -252,8 +265,8 @@
 <p>Pocket LLMG は、完全に端末上で動作する iPhone 向けの AI チャットアプリです。言語モデルはお使いのハードウェア上で動作し、アカウントもログインもクラウドサービスもなく、会話の内容が端末の外に出ることはありません。このページでは、アプリの使い方、制限事項、よくある問題の対処方法を説明します。</p>
 
 <table class="meta">
-  <tr><th>対象バージョン</th><td>1.3.7（build 2）</td></tr>
-  <tr><th>最終更新</th><td>2026年11月12日</td></tr>
+  <tr><th>対象バージョン</th><td>1.4（build 1）</td></tr>
+  <tr><th>最終更新</th><td>2026年11月16日</td></tr>
   <tr><th>プラットフォーム</th><td>iPhone、iOS 26.0 以降</td></tr>
   <tr><th>モデル</th><td>Gemma 4 E2B Instruct（テキスト専用、4bit）&mdash; 約 2.5&nbsp;GiB、ダウンロードは 1 回のみ</td></tr>
   <tr><th>インターネット接続</th><td>初回のモデルダウンロード時のみ必要です。以後は完全にオフラインで動作します。</td></tr>
@@ -267,6 +280,7 @@
     <li><a href="#start-ja">はじめに</a></li>
     <li><a href="#menus-ja">画面上のメニュー</a></li>
     <li><a href="#features-ja">機能</a></li>
+    <li><a href="#assistant-ja">Pocket Assistant との連携</a></li>
     <li><a href="#memory-ja">会話とその制限の仕組み</a></li>
     <li><a href="#trouble-ja">トラブルシューティング</a></li>
     <li><a href="#faq-ja">よくある質問</a></li>
@@ -286,7 +300,7 @@
 
 <h3>モデルメニュー（画面下部）</h3>
 <ul>
-  <li><strong>モデル名</strong> &mdash; 現在インストールされているモデルを表示します。バージョン 1.3.7 で利用できるモデルは 1 つだけのため、切り替える対象はありません。</li>
+  <li><strong>モデル名</strong> &mdash; 現在インストールされているモデルを表示します。バージョン 1.4 で利用できるモデルは 1 つだけのため、切り替える対象はありません。</li>
   <li><strong>Delete &lt;モデル&gt;</strong> &mdash; ダウンロード済みのモデルファイルとそのモデルの会話履歴を削除し、約 2.5&nbsp;GiB を解放します。次にチャットする際は再度ダウンロードが必要です。</li>
   <li><strong>HF Source</strong> &mdash; モデルファイルのダウンロード元を選びます：<code>hf-mirror.com</code>（既定）または <code>huggingface.co</code>。ダウンロードが遅い、または失敗する場合は、もう一方の提供元をお試しください。</li>
 </ul>
@@ -296,6 +310,7 @@
   <li><strong>Export&hellip;</strong> &mdash; 現在の会話を Markdown（<code>.md</code>）ファイルとして保存します。iPhone では「ファイル」アプリで保存先を選べます。</li>
   <li><strong>Storage</strong> &mdash; アプリとモデルが使用している容量を表示し、ダウンロードの失敗や中断で残ったデータを削除できます。現在の会話と保存済みの履歴を消去する <em>Clear Chat</em>（画面右上のゴミ箱ボタンと同じ動作）もここにあります。使用中のモデルは削除されません。</li>
   <li><strong>About</strong> &mdash; バージョン情報と<a href="index.html">プライバシーポリシー</a>へのリンク。</li>
+  <li><strong>Send chat to Pocket Assistant</strong> &mdash; 現在の会話をノートとして Pocket Assistant にコピーし、そのアプリを開きます。チャットの内容を記録として残したいときに便利です。返答の生成中は選べません。</li>
   <li><strong>Tools calling</strong> &mdash; 既定ではオフです。以下をご覧ください。</li>
   <li><strong>Thinking</strong> &mdash; 既定ではオフです。以下をご覧ください。</li>
 </ul>
@@ -319,6 +334,17 @@
   <p><strong>組み合わせて使いたい 2 つの切り替え：</strong> 数値を含む質問をする場合は <em>Tools calling</em> をオンのままにし、モデルに手順を追って考えてほしい場合を除いて <em>Thinking</em> はオフのままにしてください。両者は独立しています。</p>
 </div>
 
+<h2 id="assistant-ja">Pocket Assistant との連携</h2>
+
+<p>Pocket LLMG は、同じ開発者が提供するメモアプリ <strong>Pocket Assistant</strong> と連携できます。どちらの方向も任意で、すべて端末内で完結します &mdash; アップロードはなく、あなたが操作しない限り何も起きません。</p>
+
+<h3>Pocket Assistant からの質問に答える</h3>
+<p>Pocket Assistant 側で Pocket LLMG をプロバイダーとして選び、メッセージを送ると、このアプリがその質問を受け取ります。自分の会話の代わりに「Generating a reply&hellip;」という短い画面が表示され、返答ができると自動的に返され、Pocket Assistant がタスク・ノート・支出・予定・人物・アイデアとして保存します。こちらの会話は変更されません（依頼は一時的な複製で処理されます）。モデルが未読み込みの場合や、自分で返答を生成している最中は、その旨が Pocket Assistant に伝わり Retry が表示されます。画面を消したりアプリを離れたりすると、その依頼はキャンセルされます。</p>
+
+<h3>会話を Pocket Assistant へ送る</h3>
+<p><em>&hellip;</em> &rarr; <em>Send chat to Pocket Assistant</em> を選ぶと、現在の会話がノートとして Pocket Assistant の記録にコピーされます。会話が非常に長い場合は先頭側が短縮され、直近のやり取りは必ず残ります。届いたノートは他の記録と同じように編集・削除できます。</p>
+
+<p>どちらの機能も、2 つのアプリが同じ iPhone に入っていて App Group を共有していることが前提です。それらのファイルを読めるのはこの 2 つのアプリだけです。詳細は<a href="index.html">プライバシーポリシー</a>の &sect;3.1 をご覧ください。</p>
 <h2 id="memory-ja">会話とその制限の仕組み</h2>
 
 <p>Pocket LLMG は iPhone のメモリに収める必要がある小さな 4bit モデルを実行するため、意図的にごくわずかな文脈しか保持しません。これを理解すると、意外に思える挙動のほとんどが説明できます。</p>
@@ -419,13 +445,13 @@
 
 <ul>
   <li>お使いの iPhone の機種と iOS のバージョン</li>
-  <li>アプリのバージョン（<em>&hellip;</em> &rarr; <em>About</em> に表示。対応バージョンは 1.3.7、build 2 です）</li>
+  <li>アプリのバージョン（<em>&hellip;</em> &rarr; <em>About</em> に表示。対応バージョンは 1.4、build 1 です）</li>
   <li>モデルに依頼した内容、および <em>Tools calling</em> や <em>Thinking</em> が有効だったかどうか</li>
   <li>問題を再現する手順と、画面に表示されたメッセージ</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.3.7（build 2）&middot; ヘルプとサポート &middot; 最終更新 2026年11月12日<br>
+  <p>Pocket LLMG 1.4（build 1）&middot; ヘルプとサポート &middot; 最終更新 2026年11月16日<br>
   関連：<a href="index.html">プライバシーポリシー</a></p>
 </footer>
 
@@ -439,8 +465,8 @@
 <p>Pocket LLMG ist eine vollständig auf dem Gerät arbeitende KI-Chat-App für das iPhone. Das Sprachmodell läuft auf Ihrer eigenen Hardware: kein Konto, keine Anmeldung, kein Cloud-Dienst, und nichts von Ihren Gesprächen verlässt Ihr Gerät. Diese Seite erklärt, wie Sie die App bedienen, welche Grenzen sie hat und wie Sie häufige Probleme beheben.</p>
 
 <table class="meta">
-  <tr><th>Dokumentierte Version</th><td>1.3.7 (Build 2)</td></tr>
-  <tr><th>Zuletzt aktualisiert</th><td>12. November 2026</td></tr>
+  <tr><th>Dokumentierte Version</th><td>1.4 (Build 1)</td></tr>
+  <tr><th>Zuletzt aktualisiert</th><td>16. November 2026</td></tr>
   <tr><th>Plattform</th><td>iPhone, iOS 26.0 oder neuer</td></tr>
   <tr><th>Modell</th><td>Gemma 4 E2B Instruct (nur Text, 4 Bit) &mdash; etwa 2,5&nbsp;GiB, einmaliger Download</td></tr>
   <tr><th>Internet erforderlich</th><td>Nur für den ersten Modell-Download. Danach vollständig offline.</td></tr>
@@ -454,6 +480,7 @@
     <li><a href="#start-de">Erste Schritte</a></li>
     <li><a href="#menus-de">Die Menüs auf dem Bildschirm</a></li>
     <li><a href="#features-de">Funktionen</a></li>
+    <li><a href="#assistant-de">Zusammenarbeit mit Pocket Assistant</a></li>
     <li><a href="#memory-de">Wie das Gespräch und seine Grenzen funktionieren</a></li>
     <li><a href="#trouble-de">Fehlerbehebung</a></li>
     <li><a href="#faq-de">Häufige Fragen</a></li>
@@ -473,7 +500,7 @@
 
 <h3>Modellmenü (unten am Bildschirm)</h3>
 <ul>
-  <li><strong>Modellname</strong> &mdash; zeigt das aktuell installierte Modell. In Version 1.3.7 ist nur ein einziges Modell verfügbar, es gibt also nichts umzuschalten.</li>
+  <li><strong>Modellname</strong> &mdash; zeigt das aktuell installierte Modell. In Version 1.4 ist nur ein einziges Modell verfügbar, es gibt also nichts umzuschalten.</li>
   <li><strong>Delete &lt;Modell&gt;</strong> &mdash; löscht die heruntergeladenen Modelldateien und den gespeicherten Chatverlauf dieses Modells und gibt etwa 2,5&nbsp;GiB frei. Beim nächsten Chat wird ein erneuter Download verlangt.</li>
   <li><strong>HF Source</strong> &mdash; wählt, woher die Modelldateien geladen werden: <code>hf-mirror.com</code> (Standard) oder <code>huggingface.co</code>. Wenn ein Download langsam ist oder fehlschlägt, versuchen Sie die andere Quelle.</li>
 </ul>
@@ -483,6 +510,7 @@
   <li><strong>Export&hellip;</strong> &mdash; speichert das aktuelle Gespräch als Markdown-Datei (<code>.md</code>); auf dem iPhone wählen Sie das Ziel in der Dateien-App.</li>
   <li><strong>Storage</strong> &mdash; zeigt, wie viel Platz App und Modell belegen, und erlaubt das Freigeben von Daten, die durch fehlgeschlagene oder abgebrochene Downloads übrig geblieben sind; hier liegt auch <em>Clear Chat</em> (dieselbe Aktion wie die Papierkorb-Schaltfläche oben rechts), das das aktuelle Gespräch und dessen gespeicherten Verlauf löscht. Das verwendete Modell wird nie entfernt.</li>
   <li><strong>About</strong> &mdash; Versionsinformationen und ein Link zur <a href="index.html">Datenschutzerklärung</a>.</li>
+  <li><strong>Send chat to Pocket Assistant</strong> &mdash; kopiert das aktuelle Gespräch als Notiz nach Pocket Assistant und öffnet die App. Praktisch, wenn aus einem Chat etwas zum Aufbewahren geworden ist. Während einer laufenden Antwort nicht verfügbar.</li>
   <li><strong>Tools calling</strong> &mdash; standardmäßig aus; siehe unten.</li>
   <li><strong>Thinking</strong> &mdash; standardmäßig aus; siehe unten.</li>
 </ul>
@@ -506,6 +534,17 @@
   <p><strong>Zwei Schalter, die Sie kombinieren können:</strong> Lassen Sie <em>Tools calling</em> aktiv, wenn Sie Fragen mit Zahlen stellen, und lassen Sie <em>Thinking</em> aus, wenn Sie nicht ausdrücklich möchten, dass das Modell Schritt für Schritt denkt. Beide sind unabhängig.</p>
 </div>
 
+<h2 id="assistant-de">Zusammenarbeit mit Pocket Assistant</h2>
+
+<p>Pocket LLMG kann mit <strong>Pocket Assistant</strong> zusammenarbeiten, einer separaten Notizen-App desselben Entwicklers. Beide Richtungen sind optional und laufen vollständig lokal &mdash; nichts wird hochgeladen, und es passiert nur etwas, wenn Sie es auslösen.</p>
+
+<h3>Eine Anfrage von Pocket Assistant beantworten</h3>
+<p>Wenn Sie in Pocket Assistant Pocket LLMG als Anbieter wählen und eine Nachricht senden, öffnet Pocket Assistant diese App mit der Frage. Statt Ihres eigenen Chats erscheint kurz &bdquo;Generating a reply&hellip;&ldquo;; die fertige Antwort wird automatisch zurückgegeben, und Pocket Assistant speichert das Ergebnis als Aufgaben, Notizen, Ausgaben, Termine, Personen und Ideen. Ihr Gespräch hier bleibt unverändert &mdash; die Anfrage wird auf einer Arbeitskopie beantwortet. Ist kein Modell geladen oder erzeugt die App gerade selbst eine Antwort, erfährt Pocket Assistant das und zeigt &bdquo;Retry&ldquo; &mdash; Sie müssen nicht raten, warum nichts kam. Bildschirm aus oder App verlassen bricht die Anfrage ab.</p>
+
+<h3>Ein Gespräch an Pocket Assistant senden</h3>
+<p>Wählen Sie <em>&hellip;</em> &rarr; <em>Send chat to Pocket Assistant</em>, um das aktuelle Gespräch als Notiz in die Aufzeichnungen von Pocket Assistant zu kopieren. Bei sehr langen Chats wird der Anfang gekürzt, die jüngsten Beiträge bleiben immer erhalten. Die Notiz erscheint als Eintrag, den Sie wie jeden anderen bearbeiten oder löschen können.</p>
+
+<p>Beide Funktionen setzen voraus, dass beide Apps auf demselben iPhone installiert sind und eine App Group teilen; keine andere App kann diese Dateien lesen. Einzelheiten in &sect;3.1 der <a href="index.html">Datenschutzerklärung</a>.</p>
 <h2 id="memory-de">Wie das Gespräch und seine Grenzen funktionieren</h2>
 
 <p>Pocket LLMG führt ein kleines 4-Bit-Modell aus, das in den Speicher Ihres iPhones passen muss, und hält daher bewusst sehr wenig Kontext vor. Wer das versteht, kann die meisten überraschenden Verhaltensweisen erklären:</p>
@@ -606,13 +645,13 @@
 
 <ul>
   <li>Ihr iPhone-Modell und die iOS-Version;</li>
-  <li>die App-Version, zu sehen unter <em>&hellip;</em> &rarr; <em>About</em> (die unterstützte Version ist 1.3.7, Build 2);</li>
+  <li>die App-Version, zu sehen unter <em>&hellip;</em> &rarr; <em>About</em> (die unterstützte Version ist 1.4, Build 1);</li>
   <li>was Sie vom Modell verlangt haben und ob <em>Tools calling</em> oder <em>Thinking</em> aktiv war;</li>
   <li>die Schritte, mit denen sich das Problem reproduzieren lässt, und jede Meldung, die Sie auf dem Bildschirm gesehen haben.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.3.7 (Build 2) &middot; Hilfe &amp; Support &middot; Zuletzt aktualisiert am 12. November 2026<br>
+  <p>Pocket LLMG 1.4 (Build 1) &middot; Hilfe &amp; Support &middot; Zuletzt aktualisiert am 16. November 2026<br>
   Siehe auch: <a href="index.html">Datenschutzerklärung</a></p>
 </footer>
 
@@ -626,8 +665,8 @@
 <p>Pocket LLMG est une application de conversation par IA entièrement embarquée pour iPhone. Le modèle de langage s&rsquo;exécute sur votre propre matériel&nbsp;: aucun compte, aucune connexion, aucun service cloud, et rien de vos conversations ne quitte votre appareil. Cette page explique comment utiliser l&rsquo;application, quelles sont ses limites et comment résoudre les problèmes courants.</p>
 
 <table class="meta">
-  <tr><th>Version documentée</th><td>1.3.7 (build 2)</td></tr>
-  <tr><th>Dernière mise à jour</th><td>12 novembre 2026</td></tr>
+  <tr><th>Version documentée</th><td>1.4 (build 1)</td></tr>
+  <tr><th>Dernière mise à jour</th><td>16 novembre 2026</td></tr>
   <tr><th>Plateforme</th><td>iPhone, iOS 26.0 ou version ultérieure</td></tr>
   <tr><th>Modèle</th><td>Gemma 4 E2B Instruct (texte uniquement, 4 bits) &mdash; environ 2,5&nbsp;GiB, téléchargé une seule fois</td></tr>
   <tr><th>Internet nécessaire</th><td>Uniquement pour le premier téléchargement du modèle. Entièrement hors ligne ensuite.</td></tr>
@@ -641,6 +680,7 @@
     <li><a href="#start-fr">Pour commencer</a></li>
     <li><a href="#menus-fr">Les menus à l&rsquo;écran</a></li>
     <li><a href="#features-fr">Fonctionnalités</a></li>
+    <li><a href="#assistant-fr">Travailler avec Pocket Assistant</a></li>
     <li><a href="#memory-fr">Fonctionnement de la conversation et de ses limites</a></li>
     <li><a href="#trouble-fr">Résolution des problèmes</a></li>
     <li><a href="#faq-fr">Questions fréquentes</a></li>
@@ -660,7 +700,7 @@
 
 <h3>Menu du modèle (en bas de l&rsquo;écran)</h3>
 <ul>
-  <li><strong>Nom du modèle</strong> &mdash; affiche le modèle actuellement installé. La version 1.3.7 ne propose qu&rsquo;un seul modèle&nbsp;: il n&rsquo;y a donc rien à changer.</li>
+  <li><strong>Nom du modèle</strong> &mdash; affiche le modèle actuellement installé. La version 1.4 ne propose qu&rsquo;un seul modèle&nbsp;: il n&rsquo;y a donc rien à changer.</li>
   <li><strong>Delete &lt;modèle&gt;</strong> &mdash; supprime les fichiers du modèle téléchargé et l&rsquo;historique de conversation enregistré de ce modèle, libérant environ 2,5&nbsp;GiB. Un nouveau téléchargement vous sera demandé lors de votre prochaine conversation.</li>
   <li><strong>HF Source</strong> &mdash; choisit la source des fichiers du modèle&nbsp;: <code>hf-mirror.com</code> (par défaut) ou <code>huggingface.co</code>. Si un téléchargement est lent ou échoue, essayez l&rsquo;autre source.</li>
 </ul>
@@ -670,6 +710,7 @@
   <li><strong>Export&hellip;</strong> &mdash; enregistre la conversation en cours dans un fichier Markdown (<code>.md</code>)&nbsp;; sur iPhone, vous choisissez la destination dans l&rsquo;app Fichiers.</li>
   <li><strong>Storage</strong> &mdash; indique l&rsquo;espace occupé par l&rsquo;app et son modèle et permet de récupérer l&rsquo;espace laissé par des téléchargements échoués ou interrompus&nbsp;; il contient aussi <em>Clear Chat</em> (la même action que le bouton corbeille en haut à droite), qui efface la conversation en cours et son historique enregistré. Le modèle utilisé n&rsquo;est jamais supprimé.</li>
   <li><strong>About</strong> &mdash; informations de version et lien vers la <a href="index.html">Politique de confidentialité</a>.</li>
+  <li><strong>Send chat to Pocket Assistant</strong> &mdash; copie la conversation en cours dans Pocket Assistant sous forme de note et ouvre cette app. Utile quand un échange mérite d&rsquo;être conservé. Indisponible pendant la génération d&rsquo;une réponse.</li>
   <li><strong>Tools calling</strong> &mdash; désactivé par défaut&nbsp;; voir ci-dessous.</li>
   <li><strong>Thinking</strong> &mdash; désactivé par défaut&nbsp;; voir ci-dessous.</li>
 </ul>
@@ -693,6 +734,17 @@
   <p><strong>Deux options à combiner&nbsp;:</strong> laissez <em>Tools calling</em> activé si vous posez des questions avec des chiffres, et laissez <em>Thinking</em> désactivé, sauf si vous voulez réellement que le modèle raisonne étape par étape. Les deux sont indépendantes.</p>
 </div>
 
+<h2 id="assistant-fr">Travailler avec Pocket Assistant</h2>
+
+<p>Pocket LLMG peut fonctionner avec <strong>Pocket Assistant</strong>, une app de notes distincte du même développeur. Les deux sens sont facultatifs et entièrement locaux &mdash; rien n&rsquo;est téléversé, et rien ne se produit sans votre action.</p>
+
+<h3>Répondre à une demande de Pocket Assistant</h3>
+<p>Si vous choisissez Pocket LLMG comme fournisseur dans Pocket Assistant et y envoyez un message, Pocket Assistant ouvre cette app avec la question. Un bref écran &laquo;&nbsp;Generating a reply&hellip;&nbsp;&raquo; remplace votre conversation&nbsp;; la réponse est renvoyée automatiquement, et Pocket Assistant enregistre le résultat sous forme de tâches, notes, dépenses, événements, personnes et idées. Votre conversation ici n&rsquo;est pas modifiée&nbsp;: la demande est traitée sur une copie de travail. Si aucun modèle n&rsquo;est chargé, ou si l&rsquo;app est déjà en train de répondre, Pocket Assistant en est informé et affiche &laquo;&nbsp;Retry&nbsp;&raquo; &mdash; vous n&rsquo;avez pas à deviner. Verrouiller l&rsquo;écran ou quitter l&rsquo;app annule la demande.</p>
+
+<h3>Envoyer une conversation à Pocket Assistant</h3>
+<p>Choisissez <em>&hellip;</em> &rarr; <em>Send chat to Pocket Assistant</em> pour copier la conversation en cours, sous forme de note, dans les enregistrements de Pocket Assistant. Si l&rsquo;échange est très long, le début est raccourci afin de conserver les tours les plus récents. La note arrive comme un élément que vous pouvez modifier ou supprimer comme n&rsquo;importe quel autre.</p>
+
+<p>Ces deux fonctions supposent que les deux apps soient installées sur le même iPhone et partagent un App Group&nbsp;; aucune autre app ne peut lire ces fichiers. Détails au &sect;3.1 de la <a href="index.html">Politique de confidentialité</a>.</p>
 <h2 id="memory-fr">Fonctionnement de la conversation et de ses limites</h2>
 
 <p>Pocket LLMG exécute un petit modèle 4 bits qui doit tenir dans la mémoire de votre iPhone&nbsp;; il ne conserve donc volontairement que très peu de contexte. Le comprendre explique la plupart des comportements surprenants&nbsp;:</p>
@@ -793,13 +845,13 @@
 
 <ul>
   <li>le modèle de votre iPhone et la version d&rsquo;iOS&nbsp;;</li>
-  <li>la version de l&rsquo;application, visible dans <em>&hellip;</em> &rarr; <em>About</em> (la version prise en charge est la 1.3.7, build 2)&nbsp;;</li>
+  <li>la version de l&rsquo;application, visible dans <em>&hellip;</em> &rarr; <em>About</em> (la version prise en charge est la 1.4, build 1)&nbsp;;</li>
   <li>ce que vous avez demandé au modèle, et si <em>Tools calling</em> ou <em>Thinking</em> était activé&nbsp;;</li>
   <li>les étapes qui reproduisent le problème, ainsi que tout message affiché à l&rsquo;écran.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.3.7 (build 2) &middot; Aide et assistance &middot; Dernière mise à jour le 12 novembre 2026<br>
+  <p>Pocket LLMG 1.4 (build 1) &middot; Aide et assistance &middot; Dernière mise à jour le 16 novembre 2026<br>
   Voir aussi&nbsp;: <a href="index.html">Politique de confidentialité</a></p>
 </footer>
 
@@ -813,8 +865,8 @@
 <p>Pocket LLMG es una aplicación de chat con IA totalmente local para iPhone. El modelo de lenguaje se ejecuta en su propio hardware: sin cuenta, sin inicio de sesión, sin servicio en la nube, y nada de sus conversaciones sale de su dispositivo. Esta página explica cómo usar la aplicación, cuáles son sus límites y cómo resolver los problemas habituales.</p>
 
 <table class="meta">
-  <tr><th>Versión documentada</th><td>1.3.7 (compilación 2)</td></tr>
-  <tr><th>Última actualización</th><td>12 de noviembre de 2026</td></tr>
+  <tr><th>Versión documentada</th><td>1.4 (compilación 1)</td></tr>
+  <tr><th>Última actualización</th><td>16 de noviembre de 2026</td></tr>
   <tr><th>Plataforma</th><td>iPhone, iOS 26.0 o posterior</td></tr>
   <tr><th>Modelo</th><td>Gemma 4 E2B Instruct (solo texto, 4 bits) &mdash; unos 2,5&nbsp;GiB, se descarga una sola vez</td></tr>
   <tr><th>Internet necesario</th><td>Solo para la primera descarga del modelo. Totalmente sin conexión después.</td></tr>
@@ -828,6 +880,7 @@
     <li><a href="#start-es">Primeros pasos</a></li>
     <li><a href="#menus-es">Los menús en pantalla</a></li>
     <li><a href="#features-es">Funciones</a></li>
+    <li><a href="#assistant-es">Trabajar con Pocket Assistant</a></li>
     <li><a href="#memory-es">Cómo funcionan la conversación y sus límites</a></li>
     <li><a href="#trouble-es">Solución de problemas</a></li>
     <li><a href="#faq-es">Preguntas frecuentes</a></li>
@@ -847,7 +900,7 @@
 
 <h3>Menú del modelo (parte inferior de la pantalla)</h3>
 <ul>
-  <li><strong>Nombre del modelo</strong> &mdash; muestra el modelo instalado actualmente. La versión 1.3.7 solo ofrece un único modelo, así que no hay nada entre lo que cambiar.</li>
+  <li><strong>Nombre del modelo</strong> &mdash; muestra el modelo instalado actualmente. La versión 1.4 solo ofrece un único modelo, así que no hay nada entre lo que cambiar.</li>
   <li><strong>Delete &lt;modelo&gt;</strong> &mdash; elimina los archivos del modelo descargado y el historial de conversación guardado de ese modelo, liberando unos 2,5&nbsp;GiB. Se le pedirá que lo descargue de nuevo la próxima vez que quiera conversar.</li>
   <li><strong>HF Source</strong> &mdash; elige de dónde se descargan los archivos del modelo: <code>hf-mirror.com</code> (predeterminado) o <code>huggingface.co</code>. Si una descarga va lenta o falla, pruebe la otra fuente.</li>
 </ul>
@@ -857,6 +910,7 @@
   <li><strong>Export&hellip;</strong> &mdash; guarda la conversación actual como archivo Markdown (<code>.md</code>); en el iPhone elige el destino en la app Archivos.</li>
   <li><strong>Storage</strong> &mdash; muestra el espacio que ocupan la app y su modelo, y permite recuperar el espacio que dejan las descargas fallidas o interrumpidas; también incluye <em>Clear Chat</em> (la misma acción que el botón de papelera arriba a la derecha), que borra la conversación actual y su historial guardado. El modelo en uso nunca se elimina.</li>
   <li><strong>About</strong> &mdash; información de versión y un enlace a la <a href="index.html">Política de privacidad</a>.</li>
+  <li><strong>Send chat to Pocket Assistant</strong> &mdash; copia la conversación actual en Pocket Assistant como nota y abre esa app. Útil cuando una charla merece guardarse como registro. No está disponible mientras se genera una respuesta.</li>
   <li><strong>Tools calling</strong> &mdash; desactivado de forma predeterminada; véase más abajo.</li>
   <li><strong>Thinking</strong> &mdash; desactivado de forma predeterminada; véase más abajo.</li>
 </ul>
@@ -880,6 +934,17 @@
   <p><strong>Dos opciones que quizá quiera combinar:</strong> deje <em>Tools calling</em> activado si hace preguntas con números, y deje <em>Thinking</em> desactivado salvo que quiera específicamente que el modelo razone paso a paso. Ambas son independientes.</p>
 </div>
 
+<h2 id="assistant-es">Trabajar con Pocket Assistant</h2>
+
+<p>Pocket LLMG puede funcionar con <strong>Pocket Assistant</strong>, otra app de notas del mismo desarrollador. Ambas direcciones son opcionales y totalmente locales &mdash; no se sube nada y no ocurre nada salvo que usted lo pida.</p>
+
+<h3>Responder a una consulta de Pocket Assistant</h3>
+<p>Si elige Pocket LLMG como proveedor dentro de Pocket Assistant y envía un mensaje allí, Pocket Assistant abre esta app con la pregunta. En lugar de su conversación aparece brevemente &laquo;Generating a reply&hellip;&raquo;; la respuesta se devuelve sola y Pocket Assistant guarda el resultado como tareas, notas, gastos, eventos, personas e ideas. Su conversación aquí no se modifica: la solicitud se responde sobre una copia de trabajo. Si no hay modelo cargado, o esta app está ocupada con una respuesta suya, Pocket Assistant lo sabe y muestra &laquo;Retry&raquo; &mdash; no tiene que adivinar por qué no llegó nada. Apagar la pantalla o salir de la app cancela la solicitud.</p>
+
+<h3>Enviar una conversación a Pocket Assistant</h3>
+<p>Elija <em>&hellip;</em> &rarr; <em>Send chat to Pocket Assistant</em> para copiar la conversación actual, como nota, en los registros de Pocket Assistant. Si la charla es muy larga se recorta el principio, de modo que se conserven siempre los turnos más recientes. La nota llega como un elemento que puede editar o eliminar como cualquier otro.</p>
+
+<p>Ambas funciones requieren las dos apps en el mismo iPhone y un App Group compartido; ninguna otra app puede leer esos archivos. Detalles en el &sect;3.1 de la <a href="index.html">Política de privacidad</a>.</p>
 <h2 id="memory-es">Cómo funcionan la conversación y sus límites</h2>
 
 <p>Pocket LLMG ejecuta un pequeño modelo de 4 bits que debe caber en la memoria de su iPhone, por lo que conserva deliberadamente muy poco contexto. Entender esto explica la mayoría de los comportamientos sorprendentes:</p>
@@ -980,13 +1045,13 @@
 
 <ul>
   <li>el modelo de su iPhone y la versión de iOS;</li>
-  <li>la versión de la aplicación, que aparece en <em>&hellip;</em> &rarr; <em>About</em> (la versión admitida es la 1.3.7, compilación 2);</li>
+  <li>la versión de la aplicación, que aparece en <em>&hellip;</em> &rarr; <em>About</em> (la versión admitida es la 1.4, compilación 1);</li>
   <li>qué le pidió al modelo y si <em>Tools calling</em> o <em>Thinking</em> estaba activado;</li>
   <li>los pasos que reproducen el problema y cualquier mensaje que viera en pantalla.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.3.7 (compilación 2) &middot; Ayuda y soporte &middot; Última actualización: 12 de noviembre de 2026<br>
+  <p>Pocket LLMG 1.4 (compilación 1) &middot; Ayuda y soporte &middot; Última actualización: 16 de noviembre de 2026<br>
   Véase también: <a href="index.html">Política de privacidad</a></p>
 </footer>
 
@@ -1000,8 +1065,8 @@
 <p>Pocket LLMG è un&rsquo;app di chat con IA che funziona interamente sul dispositivo, per iPhone. Il modello linguistico viene eseguito sul tuo hardware: nessun account, nessun accesso, nessun servizio cloud e nulla delle tue conversazioni lascia il dispositivo. Questa pagina spiega come usare l&rsquo;app, quali sono i suoi limiti e come risolvere i problemi più comuni.</p>
 
 <table class="meta">
-  <tr><th>Versione documentata</th><td>1.3.7 (build 2)</td></tr>
-  <tr><th>Ultimo aggiornamento</th><td>12 novembre 2026</td></tr>
+  <tr><th>Versione documentata</th><td>1.4 (build 1)</td></tr>
+  <tr><th>Ultimo aggiornamento</th><td>16 novembre 2026</td></tr>
   <tr><th>Piattaforma</th><td>iPhone, iOS 26.0 o successivo</td></tr>
   <tr><th>Modello</th><td>Gemma 4 E2B Instruct (solo testo, 4 bit) &mdash; circa 2,5&nbsp;GiB, scaricato una sola volta</td></tr>
   <tr><th>Internet necessario</th><td>Solo per il primo download del modello. Poi completamente offline.</td></tr>
@@ -1015,6 +1080,7 @@
     <li><a href="#start-it">Per iniziare</a></li>
     <li><a href="#menus-it">I menu sullo schermo</a></li>
     <li><a href="#features-it">Funzionalità</a></li>
+    <li><a href="#assistant-it">Lavorare con Pocket Assistant</a></li>
     <li><a href="#memory-it">Come funzionano la conversazione e i suoi limiti</a></li>
     <li><a href="#trouble-it">Risoluzione dei problemi</a></li>
     <li><a href="#faq-it">Domande frequenti</a></li>
@@ -1034,7 +1100,7 @@
 
 <h3>Menu del modello (in basso sullo schermo)</h3>
 <ul>
-  <li><strong>Nome del modello</strong> &mdash; mostra il modello attualmente installato. La versione 1.3.7 supporta un solo modello, quindi non c&rsquo;è nulla tra cui scegliere.</li>
+  <li><strong>Nome del modello</strong> &mdash; mostra il modello attualmente installato. La versione 1.4 supporta un solo modello, quindi non c&rsquo;è nulla tra cui scegliere.</li>
   <li><strong>Delete &lt;modello&gt;</strong> &mdash; elimina i file del modello scaricato e la cronologia chat salvata di quel modello, liberando circa 2,5&nbsp;GiB. Al prossimo utilizzo ti verrà chiesto di scaricarlo di nuovo.</li>
   <li><strong>HF Source</strong> &mdash; sceglie da dove scaricare i file del modello: <code>hf-mirror.com</code> (predefinito) o <code>huggingface.co</code>. Se un download è lento o non riesce, prova l&rsquo;altra fonte.</li>
 </ul>
@@ -1044,6 +1110,7 @@
   <li><strong>Export&hellip;</strong> &mdash; salva la conversazione corrente come file Markdown (<code>.md</code>); su iPhone scegli la destinazione nell&rsquo;app File.</li>
   <li><strong>Storage</strong> &mdash; mostra quanto spazio occupano l&rsquo;app e il suo modello e permette di recuperare lo spazio lasciato da download non riusciti o interrotti; include anche <em>Clear Chat</em> (la stessa azione del pulsante cestino in alto a destra), che cancella la conversazione corrente e la cronologia salvata. Il modello in uso non viene mai rimosso.</li>
   <li><strong>About</strong> &mdash; informazioni sulla versione e un link all&rsquo;<a href="index.html">Informativa sulla privacy</a>.</li>
+  <li><strong>Send chat to Pocket Assistant</strong> &mdash; copia la conversazione corrente in Pocket Assistant come nota e apre quell&rsquo;app. Utile quando una chat merita di essere conservata. Non disponibile mentre è in corso la generazione di una risposta.</li>
   <li><strong>Tools calling</strong> &mdash; disattivato per impostazione predefinita; vedi sotto.</li>
   <li><strong>Thinking</strong> &mdash; disattivato per impostazione predefinita; vedi sotto.</li>
 </ul>
@@ -1067,6 +1134,17 @@
   <p><strong>Due opzioni che potresti voler combinare:</strong> lascia attivo <em>Tools calling</em> se fai domande con numeri, e lascia disattivato <em>Thinking</em> a meno che tu non voglia specificamente che il modello ragioni passo per passo. Le due opzioni sono indipendenti.</p>
 </div>
 
+<h2 id="assistant-it">Lavorare con Pocket Assistant</h2>
+
+<p>Pocket LLMG può lavorare insieme a <strong>Pocket Assistant</strong>, un&rsquo;app di note separata dello stesso sviluppatore. Entrambe le direzioni sono facoltative e del tutto locali &mdash; nulla viene caricato e nulla accade se non lo chiedi tu.</p>
+
+<h3>Rispondere a una richiesta di Pocket Assistant</h3>
+<p>Se scegli Pocket LLMG come fornitore dentro Pocket Assistant e invii lì un messaggio, Pocket Assistant apre questa app con la domanda. Al posto della tua conversazione appare brevemente &laquo;Generating a reply&hellip;&raquo;; la risposta viene restituita da sola e Pocket Assistant salva il risultato come attività, note, spese, eventi, persone e idee. La tua conversazione qui resta intatta: la richiesta viene gestita su una copia di lavoro. Se il modello non è caricato, o se l&rsquo;app sta già generando una tua risposta, Pocket Assistant lo viene a sapere e mostra &laquo;Retry&raquo; &mdash; non devi indovinare il motivo. Spegnere lo schermo o uscire dall&rsquo;app annulla la richiesta.</p>
+
+<h3>Inviare una conversazione a Pocket Assistant</h3>
+<p>Scegli <em>&hellip;</em> &rarr; <em>Send chat to Pocket Assistant</em> per copiare la conversazione corrente, come nota, nei record di Pocket Assistant. Se la chat è molto lunga l&rsquo;inizio viene accorciato, così gli scambi più recenti restano sempre. La nota arriva come un elemento che puoi modificare o eliminare come qualsiasi altro.</p>
+
+<p>Entrambe le funzioni richiedono le due app sullo stesso iPhone e un App Group condiviso; nessun&rsquo;altra app può leggere quei file. Dettagli nel &sect;3.1 dell&rsquo;<a href="index.html">Informativa sulla privacy</a>.</p>
 <h2 id="memory-it">Come funzionano la conversazione e i suoi limiti</h2>
 
 <p>Pocket LLMG esegue un piccolo modello a 4 bit che deve stare nella memoria del tuo iPhone, quindi mantiene deliberatamente pochissimo contesto. Capire questo spiega la maggior parte dei comportamenti inattesi:</p>
@@ -1167,13 +1245,13 @@
 
 <ul>
   <li>il modello del tuo iPhone e la versione di iOS;</li>
-  <li>la versione dell&rsquo;app, visibile in <em>&hellip;</em> &rarr; <em>About</em> (la versione supportata è la 1.3.7, build 2);</li>
+  <li>la versione dell&rsquo;app, visibile in <em>&hellip;</em> &rarr; <em>About</em> (la versione supportata è la 1.4, build 1);</li>
   <li>cosa hai chiesto al modello e se <em>Tools calling</em> o <em>Thinking</em> era attivo;</li>
   <li>i passaggi che riproducono il problema e qualsiasi messaggio visto sullo schermo.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.3.7 (build 2) &middot; Assistenza e supporto &middot; Ultimo aggiornamento 12 novembre 2026<br>
+  <p>Pocket LLMG 1.4 (build 1) &middot; Assistenza e supporto &middot; Ultimo aggiornamento 16 novembre 2026<br>
   Vedi anche: <a href="index.html">Informativa sulla privacy</a></p>
 </footer>
 

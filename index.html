@@ -62,17 +62,17 @@
 </div>
 
 <div class="callout">
-  <p><strong>Your data stays on your device.</strong> Pocket LLMG runs the AI model entirely on your iPhone. There are no accounts, no ads, no analytics, no telemetry, no crash-reporting SDKs, no third-party tracking, and no in-app purchases. The Application never sends your conversations, prompts, or model outputs to the Service Provider or to anyone else.</p>
+  <p><strong>Your data stays on your device.</strong> Pocket LLMG runs the AI model entirely on your iPhone. There are no accounts, no ads, no analytics, no telemetry, no crash-reporting SDKs, no third-party tracking, and no in-app purchases. The Application never sends your conversations, prompts, or model outputs to the Service Provider or off your iPhone. The only sharing is an optional hand-off to Pocket Assistant on the same device, described in &sect;3.1.</p>
 </div>
 
 <table class="meta">
   <tr><th>Application</th><td>Pocket LLMG (iPhone)</td></tr>
-  <tr><th>Version covered</th><td>1.3.7 (build 2)</td></tr>
+  <tr><th>Version covered</th><td>1.4 (build 1)</td></tr>
   <tr><th>Bundle identifier</th><td><code>com.vega.LLMclient</code></td></tr>
   <tr><th>Requirements</th><td>iPhone running iOS 26.0 or later</td></tr>
   <tr><th>Service Provider</th><td>BIN XIAO</td></tr>
   <tr><th>Contact</th><td><a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a></td></tr>
-  <tr><th>Effective date</th><td>October 27, 2026</td></tr>
+  <tr><th>Effective date</th><td>November 16, 2026</td></tr>
 </table>
 
 <h2>1. Data we do not collect</h2>
@@ -135,6 +135,26 @@
 
 <p>All AI processing &mdash; tokenizing your prompt, running the model, and generating the reply &mdash; happens locally on your iPhone&rsquo;s hardware. Nothing is sent to a cloud service. The diagnostics log contains only numeric memory measurements and the model identifier; it is never transmitted anywhere.</p>
 
+<h2>3.1 Shared container with Pocket Assistant (optional)</h2>
+
+<p>Pocket LLMG can work together with <strong>Pocket Assistant</strong>, a separate iPhone app from the same Service Provider. Both apps are installed on the same iPhone and the feature is entirely optional: it is used only when you trigger it, and never in the background.</p>
+
+<table class="meta">
+  <tr><th>What</th><th>Where</th><th>Purpose</th></tr>
+  <tr>
+    <td>A question, and the reply generated for it</td>
+    <td>An App Group container shared by these two apps only (<code>group.com.vega.personalassistant</code>)</td>
+    <td>Answering a request that Pocket Assistant passes in, then handing the reply back</td>
+  </tr>
+  <tr>
+    <td>A note: the conversation you chose to send</td>
+    <td>The same shared container</td>
+    <td>Copying a conversation into Pocket Assistant when you pick <em>Send chat to Pocket Assistant</em></td>
+  </tr>
+</table>
+
+<p>Files in the shared container are readable by these two apps and by nothing else. Each file is deleted as soon as the other app has read it, and any leftover is removed within 24 hours. Nothing in this exchange is uploaded: both apps run on your iPhone. If you never use <em>Send chat to Pocket Assistant</em> and never select Pocket LLMG inside Pocket Assistant, no file is ever written there.</p>
+
 <h2>4. Third-party components and model license</h2>
 
 <p>The Application includes the following open-source components, all of which run locally on your device and none of which collect data on behalf of the Service Provider:</p>
@@ -162,6 +182,7 @@
   <li><strong>Clear Chat</strong> (the trash button at the top right of the chat screen, or the Storage screen in the &ldquo;&hellip;&rdquo; menu) erases the current conversation and deletes its history files from your device.</li>
   <li><strong>Deleting a model</strong> (model menu &rarr; <em>Delete &hellip;</em>) removes the downloaded model files and that model&rsquo;s stored history, freeing about 2.5&nbsp;GiB.</li>
   <li><strong>Deleting the Application</strong> removes all of the above from your iPhone.</li>
+  <li><strong>Shared container</strong> &mdash; files written for Pocket Assistant are deleted as soon as they are read, or within 24 hours at the latest. Deleting either app removes them with the shared container.</li>
 </ul>
 
 <p>Since nothing is ever uploaded, there is no server-side copy to remove.</p>
@@ -175,7 +196,7 @@
 <p>Questions about this policy or about privacy in the Application can be sent to <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>.</p>
 
 <footer>
-  <p>Pocket LLMG 1.3.7 (build 2) &middot; Privacy Policy &middot; Effective October 27, 2026<br>
+  <p>Pocket LLMG 1.4 (build 1) &middot; Privacy Policy &middot; Effective November 16, 2026<br>
   See also: <a href="support.html">Help &amp; Support</a></p>
 </footer>
 
@@ -193,17 +214,17 @@
 </div>
 
 <div class="callout">
-  <p><strong>あなたのデータは端末内にとどまります。</strong> Pocket LLMG は AI モデルをすべてお使いの iPhone 上で実行します。アカウント、広告、解析、テレメトリ、クラッシュレポート SDK、第三者によるトラッキング、アプリ内課金はいずれもありません。本アプリが、あなたの会話・プロンプト・モデルの出力をサービス提供者やその他の誰かに送信することは一切ありません。</p>
+  <p><strong>あなたのデータは端末内にとどまります。</strong> Pocket LLMG は AI モデルをすべてお使いの iPhone 上で実行します。アカウント、広告、解析、テレメトリ、クラッシュレポート SDK、第三者によるトラッキング、アプリ内課金はいずれもありません。本アプリが、あなたの会話・プロンプト・モデルの出力をサービス提供者や第三者に送信することはなく、iPhone の外に出ることもありません。唯一の共有は、同じ端末上の Pocket Assistant への任意の受け渡しで、&sect;3.1 に記載しています。</p>
 </div>
 
 <table class="meta">
   <tr><th>アプリ</th><td>Pocket LLMG（iPhone）</td></tr>
-  <tr><th>対象バージョン</th><td>1.3.7（build 2）</td></tr>
+  <tr><th>対象バージョン</th><td>1.4（build 1）</td></tr>
   <tr><th>バンドル ID</th><td><code>com.vega.LLMclient</code></td></tr>
   <tr><th>動作環境</th><td>iOS 26.0 以降を実行する iPhone</td></tr>
   <tr><th>サービス提供者</th><td>BIN XIAO</td></tr>
   <tr><th>お問い合わせ</th><td><a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a></td></tr>
-  <tr><th>施行日</th><td>2026年10月27日</td></tr>
+  <tr><th>施行日</th><td>2026年11月16日</td></tr>
 </table>
 
 <h2>1. 収集しないデータ</h2>
@@ -266,6 +287,26 @@
 
 <p>プロンプトのトークン化、モデルの実行、返答の生成といった AI 処理はすべて、お使いの iPhone のハードウェア上でローカルに行われます。クラウドサービスに送信されるものはありません。診断ログに含まれるのは数値のメモリ計測値とモデル識別子だけで、どこにも送信されません。</p>
 
+<h2>3.1 Pocket Assistant との共有コンテナ（任意）</h2>
+
+<p>Pocket LLMG は、同じサービス提供者が提供する別の iPhone アプリ <strong>Pocket Assistant</strong> と連携できます。この機能は完全に任意で、あなたが操作したときだけ使われ、バックグラウンドで動くことはありません。</p>
+
+<table class="meta">
+  <tr><th>内容</th><th>保存場所</th><th>目的</th></tr>
+  <tr>
+    <td>質問と、それに対して生成した返答</td>
+    <td>この 2 つのアプリだけが共有する App Group コンテナ（<code>group.com.vega.personalassistant</code>）</td>
+    <td>Pocket Assistant から渡されたリクエストに答え、返答を返す</td>
+  </tr>
+  <tr>
+    <td>ノート: あなたが送信を選んだ会話</td>
+    <td>同じ共有コンテナ</td>
+    <td><em>Send chat to Pocket Assistant</em> を選んだときに会話を Pocket Assistant へ渡す</td>
+  </tr>
+</table>
+
+<p>共有コンテナ内のファイルを読めるのはこの 2 つのアプリだけで、他のアプリからは読めません。各ファイルは相手のアプリが読み取った時点で削除され、残ったものも 24 時間以内に削除されます。このやり取りはどこにも送信されません（どちらも iPhone 上で動作します）。<em>Send chat to Pocket Assistant</em> を使わず、Pocket Assistant 側で Pocket LLMG を選ばなければ、この場所にファイルが書かれることはありません。</p>
+
 <h2>4. 第三者コンポーネントとモデルのライセンス</h2>
 
 <p>本アプリには次のオープンソースコンポーネントが含まれています。いずれも端末上でローカルに動作し、サービス提供者に代わってデータを収集するものはありません。</p>
@@ -293,6 +334,7 @@
   <li><strong>Clear Chat</strong>（チャット画面右上のゴミ箱ボタン、または「&hellip;」メニューの Storage 画面内）は、現在の会話を消去し、その履歴ファイルを端末から削除します。</li>
   <li><strong>モデルの削除</strong>（モデルメニュー &rarr; <em>Delete &hellip;</em>）は、ダウンロード済みのモデルファイルとそのモデルの保存済み履歴を削除し、約 2.5&nbsp;GiB を解放します。</li>
   <li><strong>本アプリの削除</strong>は、上記すべてを iPhone から削除します。</li>
+  <li><strong>共有コンテナ</strong> &mdash; Pocket Assistant 用に書き出したファイルは、読み取られ次第、遅くとも 24 時間以内に削除されます。どちらかのアプリを削除すると共有コンテナごと消えます。</li>
 </ul>
 
 <p>何もアップロードされないため、削除すべきサーバー側のコピーは存在しません。</p>
@@ -306,7 +348,7 @@
 <p>本ポリシーまたは本アプリのプライバシーに関するご質問は、<a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> までお送りください。</p>
 
 <footer>
-  <p>Pocket LLMG 1.3.7（build 2）&middot; プライバシーポリシー &middot; 2026年10月27日施行<br>
+  <p>Pocket LLMG 1.4（build 1）&middot; プライバシーポリシー &middot; 2026年11月16日施行<br>
   関連：<a href="support.html">ヘルプとサポート</a></p>
 </footer>
 
@@ -324,17 +366,17 @@
 </div>
 
 <div class="callout">
-  <p><strong>Ihre Daten bleiben auf Ihrem Gerät.</strong> Pocket LLMG führt das KI-Modell vollständig auf Ihrem iPhone aus. Es gibt keine Konten, keine Werbung, keine Analyse, keine Telemetrie, keine SDKs zur Absturzberichterstattung, kein Tracking durch Dritte und keine In-App-Käufe. Die Anwendung übermittelt Ihre Gespräche, Eingaben und Modellausgaben niemals an den Dienstanbieter oder an sonstige Stellen.</p>
+  <p><strong>Ihre Daten bleiben auf Ihrem Gerät.</strong> Pocket LLMG führt das KI-Modell vollständig auf Ihrem iPhone aus. Es gibt keine Konten, keine Werbung, keine Analyse, keine Telemetrie, keine SDKs zur Absturzberichterstattung, kein Tracking durch Dritte und keine In-App-Käufe. Die Anwendung übermittelt Ihre Gespräche, Eingaben und Modellausgaben niemals an den Dienstanbieter oder von Ihrem iPhone weg. Die einzige Weitergabe ist eine optionale Übergabe an Pocket Assistant auf demselben Gerät, beschrieben in &sect;3.1.</p>
 </div>
 
 <table class="meta">
   <tr><th>Anwendung</th><td>Pocket LLMG (iPhone)</td></tr>
-  <tr><th>Abgedeckte Version</th><td>1.3.7 (Build 2)</td></tr>
+  <tr><th>Abgedeckte Version</th><td>1.4 (Build 1)</td></tr>
   <tr><th>Bundle-Identifier</th><td><code>com.vega.LLMclient</code></td></tr>
   <tr><th>Voraussetzungen</th><td>iPhone mit iOS 26.0 oder neuer</td></tr>
   <tr><th>Dienstanbieter</th><td>BIN XIAO</td></tr>
   <tr><th>Kontakt</th><td><a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a></td></tr>
-  <tr><th>Datum des Inkrafttretens</th><td>27. Oktober 2026</td></tr>
+  <tr><th>Datum des Inkrafttretens</th><td>16. November 2026</td></tr>
 </table>
 
 <h2>1. Daten, die wir nicht erheben</h2>
@@ -397,6 +439,26 @@
 
 <p>Die gesamte KI-Verarbeitung &mdash; Tokenisierung Ihrer Eingabe, Ausführung des Modells und Erzeugung der Antwort &mdash; erfolgt lokal auf der Hardware Ihres iPhones. Nichts wird an einen Cloud-Dienst gesendet. Das Diagnoseprotokoll enthält nur numerische Speichermesswerte und die Modellkennung; es wird nirgendwohin übermittelt.</p>
 
+<h2>3.1 Gemeinsamer Container mit Pocket Assistant (optional)</h2>
+
+<p>Pocket LLMG kann mit <strong>Pocket Assistant</strong> zusammenarbeiten, einer separaten iPhone-App desselben Dienstanbieters. Diese Funktion ist vollständig optional: Sie wird nur genutzt, wenn Sie sie auslösen, und niemals im Hintergrund.</p>
+
+<table class="meta">
+  <tr><th>Was</th><th>Wo</th><th>Zweck</th></tr>
+  <tr>
+    <td>Eine Anfrage und die dafür erzeugte Antwort</td>
+    <td>Ein App-Group-Container, den ausschließlich diese beiden Apps gemeinsam nutzen (<code>group.com.vega.personalassistant</code>)</td>
+    <td>Eine von Pocket Assistant übergebene Anfrage beantworten und die Antwort zurückgeben</td>
+  </tr>
+  <tr>
+    <td>Eine Notiz: das Gespräch, das Sie senden wollten</td>
+    <td>Derselbe gemeinsame Container</td>
+    <td>Ein Gespräch nach Pocket Assistant übertragen, wenn Sie <em>Send chat to Pocket Assistant</em> wählen</td>
+  </tr>
+</table>
+
+<p>Dateien in diesem Container können nur diese beiden Apps lesen, sonst niemand. Jede Datei wird gelöscht, sobald die andere App sie gelesen hat; Reste werden spätestens nach 24 Stunden entfernt. Bei diesem Austausch wird nichts hochgeladen &mdash; beide Apps laufen auf Ihrem iPhone. Wenn Sie <em>Send chat to Pocket Assistant</em> nie verwenden und Pocket LLMG in Pocket Assistant nie auswählen, wird dort keine Datei geschrieben.</p>
+
 <h2>4. Komponenten von Drittanbietern und Modelllizenz</h2>
 
 <p>Die Anwendung enthält die folgenden Open-Source-Komponenten. Alle laufen lokal auf Ihrem Gerät, und keine davon erhebt Daten im Auftrag des Dienstanbieters:</p>
@@ -424,6 +486,7 @@
   <li><strong>Clear Chat</strong> (die Papierkorb-Schaltfläche oben rechts im Chat-Bildschirm oder der Storage-Bildschirm im Menü &bdquo;&hellip;&ldquo;) löscht das aktuelle Gespräch und entfernt dessen Verlaufsdateien von Ihrem Gerät.</li>
   <li><strong>Ein Modell löschen</strong> (Modellmenü &rarr; <em>Delete &hellip;</em>) entfernt die heruntergeladenen Modelldateien und den gespeicherten Verlauf dieses Modells und gibt etwa 2,5&nbsp;GiB frei.</li>
   <li><strong>Die Anwendung löschen</strong> entfernt alles oben Genannte von Ihrem iPhone.</li>
+  <li><strong>Gemeinsamer Container</strong> &mdash; für Pocket Assistant geschriebene Dateien werden gelöscht, sobald sie gelesen sind, spätestens nach 24 Stunden. Beim Löschen einer der beiden Apps verschwinden sie mit dem Container.</li>
 </ul>
 
 <p>Da nichts hochgeladen wird, gibt es keine serverseitige Kopie zu entfernen.</p>
@@ -437,7 +500,7 @@
 <p>Fragen zu dieser Erklärung oder zum Datenschutz in der Anwendung richten Sie bitte an <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>.</p>
 
 <footer>
-  <p>Pocket LLMG 1.3.7 (Build 2) &middot; Datenschutzerklärung &middot; In Kraft seit 27. Oktober 2026<br>
+  <p>Pocket LLMG 1.4 (Build 1) &middot; Datenschutzerklärung &middot; In Kraft seit 16. November 2026<br>
   Siehe auch: <a href="support.html">Hilfe &amp; Support</a></p>
 </footer>
 
@@ -455,17 +518,17 @@
 </div>
 
 <div class="callout">
-  <p><strong>Vos données restent sur votre appareil.</strong> Pocket LLMG exécute le modèle d&rsquo;IA entièrement sur votre iPhone. Il n&rsquo;y a ni compte, ni publicité, ni mesure d&rsquo;audience, ni télémétrie, ni SDK de rapport de plantage, ni suivi par des tiers, ni achats intégrés. L&rsquo;Application ne transmet jamais vos conversations, vos requêtes ni les réponses du modèle au Fournisseur du service ou à quiconque.</p>
+  <p><strong>Vos données restent sur votre appareil.</strong> Pocket LLMG exécute le modèle d&rsquo;IA entièrement sur votre iPhone. Il n&rsquo;y a ni compte, ni publicité, ni mesure d&rsquo;audience, ni télémétrie, ni SDK de rapport de plantage, ni suivi par des tiers, ni achats intégrés. L&rsquo;Application ne transmet jamais vos conversations, vos requêtes ni les réponses du modèle au Fournisseur du service, ni hors de votre iPhone. Le seul partage est un transfert facultatif vers Pocket Assistant sur le même appareil, décrit au &sect;3.1.</p>
 </div>
 
 <table class="meta">
   <tr><th>Application</th><td>Pocket LLMG (iPhone)</td></tr>
-  <tr><th>Version concernée</th><td>1.3.7 (build 2)</td></tr>
+  <tr><th>Version concernée</th><td>1.4 (build 1)</td></tr>
   <tr><th>Identifiant de bundle</th><td><code>com.vega.LLMclient</code></td></tr>
   <tr><th>Configuration requise</th><td>iPhone sous iOS 26.0 ou version ultérieure</td></tr>
   <tr><th>Fournisseur du service</th><td>BIN XIAO</td></tr>
   <tr><th>Contact</th><td><a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a></td></tr>
-  <tr><th>Date d&rsquo;entrée en vigueur</th><td>27 octobre 2026</td></tr>
+  <tr><th>Date d&rsquo;entrée en vigueur</th><td>16 novembre 2026</td></tr>
 </table>
 
 <h2>1. Données que nous ne collectons pas</h2>
@@ -528,6 +591,26 @@
 
 <p>Tout le traitement d&rsquo;IA &mdash; la tokenisation de votre requête, l&rsquo;exécution du modèle et la génération de la réponse &mdash; se fait localement, sur le matériel de votre iPhone. Rien n&rsquo;est envoyé à un service cloud. Le journal de diagnostic ne contient que des mesures mémoire numériques et l&rsquo;identifiant du modèle&nbsp;; il n&rsquo;est jamais transmis où que ce soit.</p>
 
+<h2>3.1 Conteneur partagé avec Pocket Assistant (facultatif)</h2>
+
+<p>Pocket LLMG peut fonctionner avec <strong>Pocket Assistant</strong>, une autre app iPhone du même Fournisseur du service. Cette fonction est entièrement facultative&nbsp;: elle n&rsquo;est utilisée que lorsque vous la déclenchez, jamais en arrière-plan.</p>
+
+<table class="meta">
+  <tr><th>Quoi</th><th>Où</th><th>Pourquoi</th></tr>
+  <tr>
+    <td>Une requête et la réponse générée</td>
+    <td>Un conteneur de groupe partagé par ces deux apps uniquement (<code>group.com.vega.personalassistant</code>)</td>
+    <td>Répondre à une demande transmise par Pocket Assistant, puis lui rendre la réponse</td>
+  </tr>
+  <tr>
+    <td>Une note&nbsp;: la conversation que vous avez choisi d&rsquo;envoyer</td>
+    <td>Le même conteneur partagé</td>
+    <td>Copier une conversation dans Pocket Assistant lorsque vous choisissez <em>Send chat to Pocket Assistant</em></td>
+  </tr>
+</table>
+
+<p>Les fichiers de ce conteneur ne sont lisibles que par ces deux apps. Chaque fichier est supprimé dès que l&rsquo;autre app l&rsquo;a lu, et tout reste est effacé dans les 24 heures. Rien n&rsquo;est téléversé&nbsp;: les deux apps s&rsquo;exécutent sur votre iPhone. Si vous n&rsquo;utilisez jamais <em>Send chat to Pocket Assistant</em> et ne sélectionnez jamais Pocket LLMG dans Pocket Assistant, aucun fichier n&rsquo;y est écrit.</p>
+
 <h2>4. Composants tiers et licence du modèle</h2>
 
 <p>L&rsquo;Application inclut les composants open source suivants. Tous s&rsquo;exécutent localement sur votre appareil et aucun ne collecte de données pour le compte du Fournisseur du service&nbsp;:</p>
@@ -555,6 +638,7 @@
   <li><strong>Clear Chat</strong> (le bouton corbeille en haut à droite de l&rsquo;écran de conversation, ou l&rsquo;écran Storage du menu &laquo;&nbsp;&hellip;&nbsp;&raquo;) efface la conversation en cours et supprime ses fichiers d&rsquo;historique de votre appareil.</li>
   <li><strong>Supprimer un modèle</strong> (menu du modèle &rarr; <em>Delete &hellip;</em>) supprime les fichiers du modèle téléchargé et l&rsquo;historique enregistré de ce modèle, libérant environ 2,5&nbsp;GiB.</li>
   <li><strong>Supprimer l&rsquo;Application</strong> retire tout ce qui précède de votre iPhone.</li>
+  <li><strong>Conteneur partagé</strong> &mdash; les fichiers écrits pour Pocket Assistant sont supprimés dès leur lecture, au plus tard sous 24 heures. Supprimer l&rsquo;une des deux apps les efface avec le conteneur.</li>
 </ul>
 
 <p>Comme rien n&rsquo;est jamais téléversé, il n&rsquo;existe aucune copie côté serveur à supprimer.</p>
@@ -568,7 +652,7 @@
 <p>Les questions relatives à cette politique ou à la confidentialité dans l&rsquo;Application peuvent être envoyées à <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>.</p>
 
 <footer>
-  <p>Pocket LLMG 1.3.7 (build 2) &middot; Politique de confidentialité &middot; En vigueur depuis le 27 octobre 2026<br>
+  <p>Pocket LLMG 1.4 (build 1) &middot; Politique de confidentialité &middot; En vigueur depuis le 16 novembre 2026<br>
   Voir aussi&nbsp;: <a href="support.html">Aide et assistance</a></p>
 </footer>
 
@@ -586,17 +670,17 @@
 </div>
 
 <div class="callout">
-  <p><strong>Sus datos permanecen en su dispositivo.</strong> Pocket LLMG ejecuta el modelo de IA íntegramente en su iPhone. No hay cuentas, ni anuncios, ni analítica, ni telemetría, ni SDK de informes de fallos, ni seguimiento por terceros, ni compras integradas. La Aplicación nunca envía sus conversaciones, indicaciones ni las respuestas del modelo al Proveedor del servicio ni a nadie más.</p>
+  <p><strong>Sus datos permanecen en su dispositivo.</strong> Pocket LLMG ejecuta el modelo de IA íntegramente en su iPhone. No hay cuentas, ni anuncios, ni analítica, ni telemetría, ni SDK de informes de fallos, ni seguimiento por terceros, ni compras integradas. La Aplicación nunca envía sus conversaciones, indicaciones ni las respuestas del modelo al Proveedor del servicio ni fuera de su iPhone. La única cesión es un traspaso opcional a Pocket Assistant en el mismo dispositivo, descrito en el &sect;3.1.</p>
 </div>
 
 <table class="meta">
   <tr><th>Aplicación</th><td>Pocket LLMG (iPhone)</td></tr>
-  <tr><th>Versión cubierta</th><td>1.3.7 (compilación 2)</td></tr>
+  <tr><th>Versión cubierta</th><td>1.4 (compilación 1)</td></tr>
   <tr><th>Identificador de paquete</th><td><code>com.vega.LLMclient</code></td></tr>
   <tr><th>Requisitos</th><td>iPhone con iOS 26.0 o posterior</td></tr>
   <tr><th>Proveedor del servicio</th><td>BIN XIAO</td></tr>
   <tr><th>Contacto</th><td><a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a></td></tr>
-  <tr><th>Fecha de entrada en vigor</th><td>27 de octubre de 2026</td></tr>
+  <tr><th>Fecha de entrada en vigor</th><td>16 de noviembre de 2026</td></tr>
 </table>
 
 <h2>1. Datos que no recopilamos</h2>
@@ -659,6 +743,26 @@
 
 <p>Todo el procesamiento de IA &mdash; la tokenización de su indicación, la ejecución del modelo y la generación de la respuesta &mdash; ocurre localmente en el hardware de su iPhone. No se envía nada a ningún servicio en la nube. El registro de diagnóstico solo contiene mediciones numéricas de memoria y el identificador del modelo; nunca se transmite a ningún sitio.</p>
 
+<h2>3.1 Contenedor compartido con Pocket Assistant (opcional)</h2>
+
+<p>Pocket LLMG puede funcionar junto con <strong>Pocket Assistant</strong>, otra app de iPhone del mismo Proveedor del servicio. La función es totalmente opcional: solo se usa cuando usted la activa y nunca en segundo plano.</p>
+
+<table class="meta">
+  <tr><th>Qué</th><th>Dónde</th><th>Para qué</th></tr>
+  <tr>
+    <td>Una consulta y la respuesta generada</td>
+    <td>Un contenedor de grupo compartido solo por estas dos apps (<code>group.com.vega.personalassistant</code>)</td>
+    <td>Responder a una solicitud que envía Pocket Assistant y devolverle la respuesta</td>
+  </tr>
+  <tr>
+    <td>Una nota: la conversación que usted eligió enviar</td>
+    <td>El mismo contenedor compartido</td>
+    <td>Copiar una conversación a Pocket Assistant cuando elige <em>Send chat to Pocket Assistant</em></td>
+  </tr>
+</table>
+
+<p>Los archivos de ese contenedor solo los pueden leer estas dos apps. Cada archivo se elimina en cuanto la otra app lo ha leído, y cualquier resto desaparece en un plazo de 24 horas. En este intercambio no se sube nada: ambas apps se ejecutan en su iPhone. Si nunca usa <em>Send chat to Pocket Assistant</em> ni selecciona Pocket LLMG dentro de Pocket Assistant, no se escribe allí ningún archivo.</p>
+
 <h2>4. Componentes de terceros y licencia del modelo</h2>
 
 <p>La Aplicación incluye los siguientes componentes de código abierto. Todos se ejecutan localmente en su dispositivo y ninguno recopila datos en nombre del Proveedor del servicio:</p>
@@ -686,6 +790,7 @@
   <li><strong>Clear Chat</strong> (el botón de papelera arriba a la derecha de la pantalla de chat, o la pantalla Storage del menú &laquo;&hellip;&raquo;) borra la conversación actual y elimina sus archivos de historial de su dispositivo.</li>
   <li><strong>Eliminar un modelo</strong> (menú del modelo &rarr; <em>Delete &hellip;</em>) elimina los archivos del modelo descargado y el historial guardado de ese modelo, liberando unos 2,5&nbsp;GiB.</li>
   <li><strong>Eliminar la Aplicación</strong> quita todo lo anterior de su iPhone.</li>
+  <li><strong>Contenedor compartido</strong> &mdash; los archivos escritos para Pocket Assistant se eliminan en cuanto se leen, y como máximo en 24 horas. Eliminar cualquiera de las dos apps los borra junto con el contenedor.</li>
 </ul>
 
 <p>Como nunca se sube nada, no existe ninguna copia en servidores que haya que eliminar.</p>
@@ -699,7 +804,7 @@
 <p>Las preguntas sobre esta política o sobre la privacidad en la Aplicación pueden enviarse a <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>.</p>
 
 <footer>
-  <p>Pocket LLMG 1.3.7 (compilación 2) &middot; Política de privacidad &middot; En vigor desde el 27 de octubre de 2026<br>
+  <p>Pocket LLMG 1.4 (compilación 1) &middot; Política de privacidad &middot; En vigor desde el 16 de noviembre de 2026<br>
   Véase también: <a href="support.html">Ayuda y soporte</a></p>
 </footer>
 
@@ -717,17 +822,17 @@
 </div>
 
 <div class="callout">
-  <p><strong>I tuoi dati restano sul tuo dispositivo.</strong> Pocket LLMG esegue il modello di IA interamente sul tuo iPhone. Non ci sono account, pubblicità, analisi, telemetria, SDK di segnalazione dei crash, tracciamento di terze parti né acquisti in-app. L&rsquo;Applicazione non invia mai le tue conversazioni, le tue richieste o le risposte del modello al Fornitore del servizio né a chiunque altro.</p>
+  <p><strong>I tuoi dati restano sul tuo dispositivo.</strong> Pocket LLMG esegue il modello di IA interamente sul tuo iPhone. Non ci sono account, pubblicità, analisi, telemetria, SDK di segnalazione dei crash, tracciamento di terze parti né acquisti in-app. L&rsquo;Applicazione non invia mai le tue conversazioni, le tue richieste o le risposte del modello al Fornitore del servizio né fuori dal tuo iPhone. L&rsquo;unica condivisione è un passaggio facoltativo a Pocket Assistant sullo stesso dispositivo, descritto nel &sect;3.1.</p>
 </div>
 
 <table class="meta">
   <tr><th>Applicazione</th><td>Pocket LLMG (iPhone)</td></tr>
-  <tr><th>Versione interessata</th><td>1.3.7 (build 2)</td></tr>
+  <tr><th>Versione interessata</th><td>1.4 (build 1)</td></tr>
   <tr><th>Identificatore del bundle</th><td><code>com.vega.LLMclient</code></td></tr>
   <tr><th>Requisiti</th><td>iPhone con iOS 26.0 o successivo</td></tr>
   <tr><th>Fornitore del servizio</th><td>BIN XIAO</td></tr>
   <tr><th>Contatto</th><td><a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a></td></tr>
-  <tr><th>Data di entrata in vigore</th><td>27 ottobre 2026</td></tr>
+  <tr><th>Data di entrata in vigore</th><td>16 novembre 2026</td></tr>
 </table>
 
 <h2>1. Dati che non raccogliamo</h2>
@@ -790,6 +895,26 @@
 
 <p>Tutta l&rsquo;elaborazione dell&rsquo;IA &mdash; la tokenizzazione della richiesta, l&rsquo;esecuzione del modello e la generazione della risposta &mdash; avviene localmente sull&rsquo;hardware del tuo iPhone. Nulla viene inviato a un servizio cloud. Il registro di diagnostica contiene solo misurazioni numeriche della memoria e l&rsquo;identificatore del modello; non viene mai trasmesso da nessuna parte.</p>
 
+<h2>3.1 Contenitore condiviso con Pocket Assistant (facoltativo)</h2>
+
+<p>Pocket LLMG può lavorare insieme a <strong>Pocket Assistant</strong>, un&rsquo;altra app per iPhone dello stesso Fornitore del servizio. La funzione è del tutto facoltativa: viene usata solo quando la attivi tu, mai in background.</p>
+
+<table class="meta">
+  <tr><th>Cosa</th><th>Dove</th><th>Scopo</th></tr>
+  <tr>
+    <td>Una richiesta e la risposta generata</td>
+    <td>Un contenitore App Group condiviso solo da queste due app (<code>group.com.vega.personalassistant</code>)</td>
+    <td>Rispondere a una richiesta inviata da Pocket Assistant e restituirle la risposta</td>
+  </tr>
+  <tr>
+    <td>Una nota: la conversazione che hai scelto di inviare</td>
+    <td>Lo stesso contenitore condiviso</td>
+    <td>Copiare una conversazione in Pocket Assistant quando scegli <em>Send chat to Pocket Assistant</em></td>
+  </tr>
+</table>
+
+<p>I file in quel contenitore sono leggibili solo da queste due app. Ogni file viene eliminato appena l&rsquo;altra app lo ha letto, e i residui vengono rimossi entro 24 ore. In questo scambio nulla viene caricato: entrambe le app girano sul tuo iPhone. Se non usi mai <em>Send chat to Pocket Assistant</em> e non selezioni mai Pocket LLMG dentro Pocket Assistant, lì non viene scritto alcun file.</p>
+
 <h2>4. Componenti di terze parti e licenza del modello</h2>
 
 <p>L&rsquo;Applicazione include i seguenti componenti open source. Tutti vengono eseguiti localmente sul tuo dispositivo e nessuno raccoglie dati per conto del Fornitore del servizio:</p>
@@ -817,6 +942,7 @@
   <li><strong>Clear Chat</strong> (il pulsante cestino in alto a destra nella schermata della chat, oppure la schermata Storage del menu &laquo;&hellip;&raquo;) cancella la conversazione corrente ed elimina i suoi file di cronologia dal dispositivo.</li>
   <li><strong>Eliminare un modello</strong> (menu del modello &rarr; <em>Delete &hellip;</em>) rimuove i file del modello scaricato e la cronologia salvata di quel modello, liberando circa 2,5&nbsp;GiB.</li>
   <li><strong>Eliminare l&rsquo;Applicazione</strong> rimuove tutto quanto sopra dal tuo iPhone.</li>
+  <li><strong>Contenitore condiviso</strong> &mdash; i file scritti per Pocket Assistant vengono eliminati appena letti, al più tardi entro 24 ore. Eliminando una delle due app spariscono con il contenitore.</li>
 </ul>
 
 <p>Poiché nulla viene mai caricato, non esiste alcuna copia lato server da rimuovere.</p>
@@ -830,7 +956,7 @@
 <p>Le domande su questa informativa o sulla privacy nell&rsquo;Applicazione possono essere inviate a <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a>.</p>
 
 <footer>
-  <p>Pocket LLMG 1.3.7 (build 2) &middot; Informativa sulla privacy &middot; In vigore dal 27 ottobre 2026<br>
+  <p>Pocket LLMG 1.4 (build 1) &middot; Informativa sulla privacy &middot; In vigore dal 16 novembre 2026<br>
   Vedi anche: <a href="support.html">Assistenza e supporto</a></p>
 </footer>
 
