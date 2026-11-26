@@ -65,8 +65,8 @@
 <p>Pocket LLMG is a fully on-device AI chat app for iPhone. The language model runs on your own hardware: no account, no sign-in, no cloud service, and nothing about your conversations leaves your device. This page explains how to use the app, what its limits are, and how to fix common problems.</p>
 
 <table class="meta">
-  <tr><th>Version documented</th><td>1.4.1 (build 1)</td></tr>
-  <tr><th>Last updated</th><td>November 18, 2026</td></tr>
+  <tr><th>Version documented</th><td>1.4.2 (build 1)</td></tr>
+  <tr><th>Last updated</th><td>November 26, 2026</td></tr>
   <tr><th>Platform</th><td>iPhone, iOS 26.0 or later</td></tr>
   <tr><th>Model</th><td>Gemma 4 E2B Instruct (text-only, 4-bit) &mdash; about 2.5&nbsp;GiB, downloaded once</td></tr>
   <tr><th>Internet needed</th><td>Only for the first model download. Fully offline afterwards.</td></tr>
@@ -213,7 +213,7 @@
 <p>No. The model is text-only, so the app does not offer image input.</p>
 
 <h3>Where is my data stored, and how do I delete it?</h3>
-<p>Everything is inside the app&rsquo;s private storage on your iPhone: the model in <code>Documents/.localllmclient/</code>, your chat history in <code>Application Support/LLMclient/History/</code>, one preference in system settings storage, and a small local memory diagnostics log in <code>Documents/diagnostics.log</code>. Use <em>Clear Chat</em> (the trash button at the top right) for the conversation, <em>Delete &lt;model&gt;</em> for the model files, or delete the app to remove all of it. Nothing is stored on any server.</p>
+<p>Everything is inside the app&rsquo;s private storage on your iPhone: the model in <code>Documents/.localllmclient/</code>, your chat history in <code>Application Support/LLMclient/History/</code>, one preference in system settings storage, and a small local memory diagnostics log in <code>Documents/diagnostics.log</code>. Use <em>Clear Chat</em> (the trash button at the top right) for the conversation, <em>Delete &lt;model&gt;</em> for the model files, or delete the app to remove all of it. Nothing is stored on any server, and none of these files are included in iCloud device backups.</p>
 
 <h3>Why is the app &ldquo;Pocket LLMG&rdquo; but the bundle identifier says &ldquo;LLMclient&rdquo;?</h3>
 <p>The app has had more than one name over its life; since version 1.1.9 it is called Pocket LLMG (before that, LocalGemma). Its technical bundle identifier was deliberately left unchanged so that existing installations keep their downloaded model, history and preferences.</p>
@@ -245,13 +245,13 @@
 
 <ul>
   <li>your iPhone model and iOS version;</li>
-  <li>the app version, shown in <em>&hellip;</em> &rarr; <em>About</em> (the supported version is 1.4, build 1);</li>
+  <li>the app version, shown in <em>&hellip;</em> &rarr; <em>About</em> (the supported version is 1.4.2, build 1);</li>
   <li>what you asked the model to do, and whether <em>Tools calling</em> or <em>Thinking</em> was enabled;</li>
   <li>the steps that reproduce the problem, and any message you saw on screen.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.4.1 (build 1) &middot; Help &amp; Support &middot; Last updated November 18, 2026<br>
+  <p>Pocket LLMG 1.4.2 (build 1) &middot; Help &amp; Support &middot; Last updated November 26, 2026<br>
   See also: <a href="index.html">Privacy Policy</a></p>
 </footer>
 
@@ -265,8 +265,8 @@
 <p>Pocket LLMG は、完全に端末上で動作する iPhone 向けの AI チャットアプリです。言語モデルはお使いのハードウェア上で動作し、アカウントもログインもクラウドサービスもなく、会話の内容が端末の外に出ることはありません。このページでは、アプリの使い方、制限事項、よくある問題の対処方法を説明します。</p>
 
 <table class="meta">
-  <tr><th>対象バージョン</th><td>1.4.1（build 1）</td></tr>
-  <tr><th>最終更新</th><td>2026年11月18日</td></tr>
+  <tr><th>対象バージョン</th><td>1.4.2（build 1）</td></tr>
+  <tr><th>最終更新</th><td>2026年11月26日</td></tr>
   <tr><th>プラットフォーム</th><td>iPhone、iOS 26.0 以降</td></tr>
   <tr><th>モデル</th><td>Gemma 4 E2B Instruct（テキスト専用、4bit）&mdash; 約 2.5&nbsp;GiB、ダウンロードは 1 回のみ</td></tr>
   <tr><th>インターネット接続</th><td>初回のモデルダウンロード時のみ必要です。以後は完全にオフラインで動作します。</td></tr>
@@ -413,7 +413,7 @@
 <p>いいえ。モデルはテキスト専用のため、画像入力には対応していません。</p>
 
 <h3>データはどこに保存され、どうやって削除しますか？</h3>
-<p>すべて iPhone 上の本アプリ専用領域にあります。モデルは <code>Documents/.localllmclient/</code>、チャット履歴は <code>Application Support/LLMclient/History/</code>、設定はシステムの設定ストレージに 1 件、そして小さなローカルのメモリ診断ログが <code>Documents/diagnostics.log</code> に保存されます。会話は <em>Clear Chat</em>（画面右上のゴミ箱ボタン）、モデルファイルは <em>Delete &lt;モデル&gt;</em>、すべてを削除するにはアプリの削除を使ってください。サーバーには何も保存されていません。</p>
+<p>すべて iPhone 上の本アプリ専用領域にあります。モデルは <code>Documents/.localllmclient/</code>、チャット履歴は <code>Application Support/LLMclient/History/</code>、設定はシステムの設定ストレージに 1 件、そして小さなローカルのメモリ診断ログが <code>Documents/diagnostics.log</code> に保存されます。会話は <em>Clear Chat</em>（画面右上のゴミ箱ボタン）、モデルファイルは <em>Delete &lt;モデル&gt;</em>、すべてを削除するにはアプリの削除を使ってください。サーバーには何も保存されておらず、これらのファイルは iCloud のデバイスバックアップにも含まれません。</p>
 
 <h3>アプリ名は「Pocket LLMG」なのに、バンドル ID が「LLMclient」なのはなぜですか？</h3>
 <p>このアプリはこれまでに何度か名前を変更しており、バージョン 1.1.9 以降は Pocket LLMG という名前です（それ以前は LocalGemma）。技術的なバンドル ID は、既存のインストール環境でダウンロード済みのモデル、履歴、設定をそのまま引き継げるよう、意図的に変更していません。</p>
@@ -445,13 +445,13 @@
 
 <ul>
   <li>お使いの iPhone の機種と iOS のバージョン</li>
-  <li>アプリのバージョン（<em>&hellip;</em> &rarr; <em>About</em> に表示。対応バージョンは 1.4、build 1 です）</li>
+  <li>アプリのバージョン（<em>&hellip;</em> &rarr; <em>About</em> に表示。対応バージョンは 1.4.2、build 1 です）</li>
   <li>モデルに依頼した内容、および <em>Tools calling</em> や <em>Thinking</em> が有効だったかどうか</li>
   <li>問題を再現する手順と、画面に表示されたメッセージ</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.4.1（build 1）&middot; ヘルプとサポート &middot; 最終更新 2026年11月18日<br>
+  <p>Pocket LLMG 1.4.2（build 1）&middot; ヘルプとサポート &middot; 最終更新 2026年11月26日<br>
   関連：<a href="index.html">プライバシーポリシー</a></p>
 </footer>
 
@@ -465,8 +465,8 @@
 <p>Pocket LLMG ist eine vollständig auf dem Gerät arbeitende KI-Chat-App für das iPhone. Das Sprachmodell läuft auf Ihrer eigenen Hardware: kein Konto, keine Anmeldung, kein Cloud-Dienst, und nichts von Ihren Gesprächen verlässt Ihr Gerät. Diese Seite erklärt, wie Sie die App bedienen, welche Grenzen sie hat und wie Sie häufige Probleme beheben.</p>
 
 <table class="meta">
-  <tr><th>Dokumentierte Version</th><td>1.4.1 (Build 1)</td></tr>
-  <tr><th>Zuletzt aktualisiert</th><td>18. November 2026</td></tr>
+  <tr><th>Dokumentierte Version</th><td>1.4.2 (Build 1)</td></tr>
+  <tr><th>Zuletzt aktualisiert</th><td>26. November 2026</td></tr>
   <tr><th>Plattform</th><td>iPhone, iOS 26.0 oder neuer</td></tr>
   <tr><th>Modell</th><td>Gemma 4 E2B Instruct (nur Text, 4 Bit) &mdash; etwa 2,5&nbsp;GiB, einmaliger Download</td></tr>
   <tr><th>Internet erforderlich</th><td>Nur für den ersten Modell-Download. Danach vollständig offline.</td></tr>
@@ -613,7 +613,7 @@
 <p>Nein. Das Modell ist reiner Text, daher bietet die App keine Bildeingabe an.</p>
 
 <h3>Wo werden meine Daten gespeichert, und wie lösche ich sie?</h3>
-<p>Alles liegt im privaten Speicher der App auf Ihrem iPhone: das Modell in <code>Documents/.localllmclient/</code>, Ihr Chatverlauf in <code>Application Support/LLMclient/History/</code>, eine Einstellung im Systemspeicher und ein kleines lokales Speicherdiagnoseprotokoll in <code>Documents/diagnostics.log</code>. Nutzen Sie <em>Clear Chat</em> (Papierkorb-Schaltfläche oben rechts) für das Gespräch, <em>Delete &lt;Modell&gt;</em> für die Modelldateien, oder löschen Sie die App, um alles zu entfernen. Auf keinem Server wird etwas gespeichert.</p>
+<p>Alles liegt im privaten Speicher der App auf Ihrem iPhone: das Modell in <code>Documents/.localllmclient/</code>, Ihr Chatverlauf in <code>Application Support/LLMclient/History/</code>, eine Einstellung im Systemspeicher und ein kleines lokales Speicherdiagnoseprotokoll in <code>Documents/diagnostics.log</code>. Nutzen Sie <em>Clear Chat</em> (Papierkorb-Schaltfläche oben rechts) für das Gespräch, <em>Delete &lt;Modell&gt;</em> für die Modelldateien, oder löschen Sie die App, um alles zu entfernen. Auf keinem Server wird etwas gespeichert, und keine dieser Dateien ist in iCloud-Gerätebackups enthalten.</p>
 
 <h3>Warum heißt die App &bdquo;Pocket LLMG&ldquo;, der Bundle-Identifier aber &bdquo;LLMclient&ldquo;?</h3>
 <p>Die App hat im Laufe der Zeit mehr als einen Namen getragen; seit Version 1.1.9 heißt sie Pocket LLMG (davor LocalGemma). Ihr technischer Bundle-Identifier wurde bewusst unverändert gelassen, damit bestehende Installationen ihr heruntergeladenes Modell, ihren Verlauf und ihre Einstellungen behalten.</p>
@@ -645,13 +645,13 @@
 
 <ul>
   <li>Ihr iPhone-Modell und die iOS-Version;</li>
-  <li>die App-Version, zu sehen unter <em>&hellip;</em> &rarr; <em>About</em> (die unterstützte Version ist 1.4, Build 1);</li>
+  <li>die App-Version, zu sehen unter <em>&hellip;</em> &rarr; <em>About</em> (die unterstützte Version ist 1.4.2, Build 1);</li>
   <li>was Sie vom Modell verlangt haben und ob <em>Tools calling</em> oder <em>Thinking</em> aktiv war;</li>
   <li>die Schritte, mit denen sich das Problem reproduzieren lässt, und jede Meldung, die Sie auf dem Bildschirm gesehen haben.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.4.1 (Build 1) &middot; Hilfe &amp; Support &middot; Zuletzt aktualisiert am 18. November 2026<br>
+  <p>Pocket LLMG 1.4.2 (Build 1) &middot; Hilfe &amp; Support &middot; Zuletzt aktualisiert am 26. November 2026<br>
   Siehe auch: <a href="index.html">Datenschutzerklärung</a></p>
 </footer>
 
@@ -665,8 +665,8 @@
 <p>Pocket LLMG est une application de conversation par IA entièrement embarquée pour iPhone. Le modèle de langage s&rsquo;exécute sur votre propre matériel&nbsp;: aucun compte, aucune connexion, aucun service cloud, et rien de vos conversations ne quitte votre appareil. Cette page explique comment utiliser l&rsquo;application, quelles sont ses limites et comment résoudre les problèmes courants.</p>
 
 <table class="meta">
-  <tr><th>Version documentée</th><td>1.4.1 (build 1)</td></tr>
-  <tr><th>Dernière mise à jour</th><td>18 novembre 2026</td></tr>
+  <tr><th>Version documentée</th><td>1.4.2 (build 1)</td></tr>
+  <tr><th>Dernière mise à jour</th><td>26 novembre 2026</td></tr>
   <tr><th>Plateforme</th><td>iPhone, iOS 26.0 ou version ultérieure</td></tr>
   <tr><th>Modèle</th><td>Gemma 4 E2B Instruct (texte uniquement, 4 bits) &mdash; environ 2,5&nbsp;GiB, téléchargé une seule fois</td></tr>
   <tr><th>Internet nécessaire</th><td>Uniquement pour le premier téléchargement du modèle. Entièrement hors ligne ensuite.</td></tr>
@@ -813,7 +813,7 @@
 <p>Non. Le modèle est uniquement textuel&nbsp;: l&rsquo;application ne propose donc pas d&rsquo;entrée d&rsquo;images.</p>
 
 <h3>Où sont stockées mes données et comment les supprimer&nbsp;?</h3>
-<p>Tout se trouve dans l&rsquo;espace de stockage privé de l&rsquo;application sur votre iPhone&nbsp;: le modèle dans <code>Documents/.localllmclient/</code>, votre historique de conversation dans <code>Application Support/LLMclient/History/</code>, une préférence dans le stockage système et un petit journal local de diagnostic mémoire dans <code>Documents/diagnostics.log</code>. Utilisez <em>Clear Chat</em> (le bouton corbeille en haut à droite) pour la conversation, <em>Delete &lt;modèle&gt;</em> pour les fichiers du modèle, ou supprimez l&rsquo;application pour tout effacer. Rien n&rsquo;est stocké sur un serveur.</p>
+<p>Tout se trouve dans l&rsquo;espace de stockage privé de l&rsquo;application sur votre iPhone&nbsp;: le modèle dans <code>Documents/.localllmclient/</code>, votre historique de conversation dans <code>Application Support/LLMclient/History/</code>, une préférence dans le stockage système et un petit journal local de diagnostic mémoire dans <code>Documents/diagnostics.log</code>. Utilisez <em>Clear Chat</em> (le bouton corbeille en haut à droite) pour la conversation, <em>Delete &lt;modèle&gt;</em> pour les fichiers du modèle, ou supprimez l&rsquo;application pour tout effacer. Rien n&rsquo;est stocké sur un serveur, et aucun de ces fichiers n&rsquo;est inclus dans les sauvegardes iCloud de l&rsquo;appareil.</p>
 
 <h3>Pourquoi l&rsquo;application s&rsquo;appelle-t-elle &laquo;&nbsp;Pocket LLMG&nbsp;&raquo; alors que l&rsquo;identifiant de bundle indique &laquo;&nbsp;LLMclient&nbsp;&raquo;&nbsp;?</h3>
 <p>Au fil du temps, l&rsquo;application a porté plusieurs noms&nbsp;; depuis la version 1.1.9, elle s&rsquo;appelle Pocket LLMG (auparavant LocalGemma). Son identifiant de bundle technique a été délibérément laissé inchangé afin que les installations existantes conservent leur modèle téléchargé, leur historique et leurs préférences.</p>
@@ -845,13 +845,13 @@
 
 <ul>
   <li>le modèle de votre iPhone et la version d&rsquo;iOS&nbsp;;</li>
-  <li>la version de l&rsquo;application, visible dans <em>&hellip;</em> &rarr; <em>About</em> (la version prise en charge est la 1.4, build 1)&nbsp;;</li>
+  <li>la version de l&rsquo;application, visible dans <em>&hellip;</em> &rarr; <em>About</em> (la version prise en charge est la 1.4.2, build 1)&nbsp;;</li>
   <li>ce que vous avez demandé au modèle, et si <em>Tools calling</em> ou <em>Thinking</em> était activé&nbsp;;</li>
   <li>les étapes qui reproduisent le problème, ainsi que tout message affiché à l&rsquo;écran.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.4.1 (build 1) &middot; Aide et assistance &middot; Dernière mise à jour le 18 novembre 2026<br>
+  <p>Pocket LLMG 1.4.2 (build 1) &middot; Aide et assistance &middot; Dernière mise à jour le 26 novembre 2026<br>
   Voir aussi&nbsp;: <a href="index.html">Politique de confidentialité</a></p>
 </footer>
 
@@ -865,8 +865,8 @@
 <p>Pocket LLMG es una aplicación de chat con IA totalmente local para iPhone. El modelo de lenguaje se ejecuta en su propio hardware: sin cuenta, sin inicio de sesión, sin servicio en la nube, y nada de sus conversaciones sale de su dispositivo. Esta página explica cómo usar la aplicación, cuáles son sus límites y cómo resolver los problemas habituales.</p>
 
 <table class="meta">
-  <tr><th>Versión documentada</th><td>1.4.1 (compilación 1)</td></tr>
-  <tr><th>Última actualización</th><td>18 de noviembre de 2026</td></tr>
+  <tr><th>Versión documentada</th><td>1.4.2 (compilación 1)</td></tr>
+  <tr><th>Última actualización</th><td>26 de noviembre de 2026</td></tr>
   <tr><th>Plataforma</th><td>iPhone, iOS 26.0 o posterior</td></tr>
   <tr><th>Modelo</th><td>Gemma 4 E2B Instruct (solo texto, 4 bits) &mdash; unos 2,5&nbsp;GiB, se descarga una sola vez</td></tr>
   <tr><th>Internet necesario</th><td>Solo para la primera descarga del modelo. Totalmente sin conexión después.</td></tr>
@@ -1013,7 +1013,7 @@
 <p>No. El modelo es solo de texto, así que la aplicación no ofrece entrada de imágenes.</p>
 
 <h3>¿Dónde se guardan mis datos y cómo los elimino?</h3>
-<p>Todo está en el almacenamiento privado de la aplicación en su iPhone: el modelo en <code>Documents/.localllmclient/</code>, su historial de conversaciones en <code>Application Support/LLMclient/History/</code>, una preferencia en el almacenamiento del sistema y un pequeño registro local de diagnóstico de memoria en <code>Documents/diagnostics.log</code>. Usa <em>Clear Chat</em> (el botón de papelera arriba a la derecha) para la conversación, <em>Delete &lt;modelo&gt;</em> para los archivos del modelo, o elimine la aplicación para quitarlo todo. No se guarda nada en ningún servidor.</p>
+<p>Todo está en el almacenamiento privado de la aplicación en su iPhone: el modelo en <code>Documents/.localllmclient/</code>, su historial de conversaciones en <code>Application Support/LLMclient/History/</code>, una preferencia en el almacenamiento del sistema y un pequeño registro local de diagnóstico de memoria en <code>Documents/diagnostics.log</code>. Usa <em>Clear Chat</em> (el botón de papelera arriba a la derecha) para la conversación, <em>Delete &lt;modelo&gt;</em> para los archivos del modelo, o elimine la aplicación para quitarlo todo. No se guarda nada en ningún servidor y ninguno de estos archivos se incluye en las copias de seguridad de iCloud del dispositivo.</p>
 
 <h3>¿Por qué la aplicación se llama &laquo;Pocket LLMG&raquo; pero el identificador de paquete dice &laquo;LLMclient&raquo;?</h3>
 <p>La aplicación ha tenido más de un nombre con el tiempo; desde la versión 1.1.9 se llama Pocket LLMG (antes, LocalGemma). Su identificador de paquete técnico se dejó deliberadamente sin cambios para que las instalaciones existentes conserven el modelo descargado, el historial y las preferencias.</p>
@@ -1045,13 +1045,13 @@
 
 <ul>
   <li>el modelo de su iPhone y la versión de iOS;</li>
-  <li>la versión de la aplicación, que aparece en <em>&hellip;</em> &rarr; <em>About</em> (la versión admitida es la 1.4, compilación 1);</li>
+  <li>la versión de la aplicación, que aparece en <em>&hellip;</em> &rarr; <em>About</em> (la versión admitida es la 1.4.2, compilación 1);</li>
   <li>qué le pidió al modelo y si <em>Tools calling</em> o <em>Thinking</em> estaba activado;</li>
   <li>los pasos que reproducen el problema y cualquier mensaje que viera en pantalla.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.4.1 (compilación 1) &middot; Ayuda y soporte &middot; Última actualización: 18 de noviembre de 2026<br>
+  <p>Pocket LLMG 1.4.2 (compilación 1) &middot; Ayuda y soporte &middot; Última actualización: 26 de noviembre de 2026<br>
   Véase también: <a href="index.html">Política de privacidad</a></p>
 </footer>
 
@@ -1065,8 +1065,8 @@
 <p>Pocket LLMG è un&rsquo;app di chat con IA che funziona interamente sul dispositivo, per iPhone. Il modello linguistico viene eseguito sul tuo hardware: nessun account, nessun accesso, nessun servizio cloud e nulla delle tue conversazioni lascia il dispositivo. Questa pagina spiega come usare l&rsquo;app, quali sono i suoi limiti e come risolvere i problemi più comuni.</p>
 
 <table class="meta">
-  <tr><th>Versione documentata</th><td>1.4.1 (build 1)</td></tr>
-  <tr><th>Ultimo aggiornamento</th><td>18 novembre 2026</td></tr>
+  <tr><th>Versione documentata</th><td>1.4.2 (build 1)</td></tr>
+  <tr><th>Ultimo aggiornamento</th><td>26 novembre 2026</td></tr>
   <tr><th>Piattaforma</th><td>iPhone, iOS 26.0 o successivo</td></tr>
   <tr><th>Modello</th><td>Gemma 4 E2B Instruct (solo testo, 4 bit) &mdash; circa 2,5&nbsp;GiB, scaricato una sola volta</td></tr>
   <tr><th>Internet necessario</th><td>Solo per il primo download del modello. Poi completamente offline.</td></tr>
@@ -1213,7 +1213,7 @@
 <p>No. Il modello è solo testo, quindi l&rsquo;app non offre input per le immagini.</p>
 
 <h3>Dove sono conservati i miei dati e come li elimino?</h3>
-<p>Tutto si trova nello spazio di archiviazione privato dell&rsquo;app sul tuo iPhone: il modello in <code>Documents/.localllmclient/</code>, la cronologia delle chat in <code>Application Support/LLMclient/History/</code>, una preferenza nella memoria di sistema e un piccolo registro locale di diagnostica della memoria in <code>Documents/diagnostics.log</code>. Usa <em>Clear Chat</em> (il pulsante cestino in alto a destra) per la conversazione, <em>Delete &lt;modello&gt;</em> per i file del modello, oppure elimina l&rsquo;app per rimuovere tutto. Nulla viene conservato su alcun server.</p>
+<p>Tutto si trova nello spazio di archiviazione privato dell&rsquo;app sul tuo iPhone: il modello in <code>Documents/.localllmclient/</code>, la cronologia delle chat in <code>Application Support/LLMclient/History/</code>, una preferenza nella memoria di sistema e un piccolo registro locale di diagnostica della memoria in <code>Documents/diagnostics.log</code>. Usa <em>Clear Chat</em> (il pulsante cestino in alto a destra) per la conversazione, <em>Delete &lt;modello&gt;</em> per i file del modello, oppure elimina l&rsquo;app per rimuovere tutto. Nulla viene conservato su alcun server e nessuno di questi file è incluso nei backup iCloud del dispositivo.</p>
 
 <h3>Perché l&rsquo;app si chiama &laquo;Pocket LLMG&raquo; ma l&rsquo;identificatore del bundle dice &laquo;LLMclient&raquo;?</h3>
 <p>Nel tempo l&rsquo;app ha avuto più di un nome; dalla versione 1.1.9 si chiama Pocket LLMG (in precedenza LocalGemma). Il suo identificatore di bundle tecnico è stato lasciato intenzionalmente invariato, così le installazioni esistenti mantengono il modello scaricato, la cronologia e le preferenze.</p>
@@ -1245,13 +1245,13 @@
 
 <ul>
   <li>il modello del tuo iPhone e la versione di iOS;</li>
-  <li>la versione dell&rsquo;app, visibile in <em>&hellip;</em> &rarr; <em>About</em> (la versione supportata è la 1.4, build 1);</li>
+  <li>la versione dell&rsquo;app, visibile in <em>&hellip;</em> &rarr; <em>About</em> (la versione supportata è la 1.4.2, build 1);</li>
   <li>cosa hai chiesto al modello e se <em>Tools calling</em> o <em>Thinking</em> era attivo;</li>
   <li>i passaggi che riproducono il problema e qualsiasi messaggio visto sullo schermo.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.4.1 (build 1) &middot; Assistenza e supporto &middot; Ultimo aggiornamento 18 novembre 2026<br>
+  <p>Pocket LLMG 1.4.2 (build 1) &middot; Assistenza e supporto &middot; Ultimo aggiornamento 26 novembre 2026<br>
   Vedi anche: <a href="index.html">Informativa sulla privacy</a></p>
 </footer>
 
