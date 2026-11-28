@@ -65,8 +65,8 @@
 <p>Pocket LLMG is a fully on-device AI chat app for iPhone. The language model runs on your own hardware: no account, no sign-in, no cloud service, and nothing about your conversations leaves your device. This page explains how to use the app, what its limits are, and how to fix common problems.</p>
 
 <table class="meta">
-  <tr><th>Version documented</th><td>1.4.2 (build 1)</td></tr>
-  <tr><th>Last updated</th><td>November 26, 2026</td></tr>
+  <tr><th>Version documented</th><td>1.4.3 (build 1)</td></tr>
+  <tr><th>Last updated</th><td>November 28, 2026</td></tr>
   <tr><th>Platform</th><td>iPhone, iOS 26.0 or later</td></tr>
   <tr><th>Model</th><td>Gemma 4 E2B Instruct (text-only, 4-bit) &mdash; about 2.5&nbsp;GiB, downloaded once</td></tr>
   <tr><th>Internet needed</th><td>Only for the first model download. Fully offline afterwards.</td></tr>
@@ -128,7 +128,7 @@
 <p>Tools run locally, so enabling them does not affect privacy. Enabling tools makes each reply slightly slower, because the model takes an extra round to request the tool and then read its result.</p>
 
 <h3>Thinking</h3>
-<p>Thinking turns on the model&rsquo;s built-in reasoning mode, in which it works through a problem before answering. It is <strong>off by default</strong> because it is noticeably slower and it consumes part of the same limited reply budget described below. Your choice is remembered between launches. Because the setting is applied when the model session is created, switching it reloads the model &mdash; expect a few seconds of &ldquo;Loading model weights&hellip;&rdquo; and a brief full-screen overlay. Your conversation is preserved across the reload.</p>
+<p>Thinking turns on the model&rsquo;s built-in reasoning mode, in which it works through a problem before answering. It is <strong>off by default</strong> because it is noticeably slower and it consumes part of the same limited reply budget described below. Your choice is remembered between launches. Because the setting is applied when the model session is created, switching it reloads the model &mdash; expect a few seconds of loading; a small status line at the top of the chat shows it. Your conversation is preserved across the reload.</p>
 
 <div class="callout warn">
   <p><strong>Two toggles you may want to combine:</strong> leave <em>Tools calling</em> on if you ask questions with numbers, and leave <em>Thinking</em> off unless you specifically want the model to reason step by step. Both are independent.</p>
@@ -178,7 +178,7 @@
   </tr>
   <tr>
     <td>&ldquo;Loading model weights&hellip;&rdquo; seems to take a long time</td>
-    <td>The app is loading roughly 2.5&nbsp;GiB of weights into memory. A cold load takes noticeably longer than a reload of an already-downloaded model. Wait for the overlay to disappear; do not force-quit.</td>
+    <td>The app is loading roughly 2.5&nbsp;GiB of weights into memory. A cold load takes noticeably longer than a reload of an already-downloaded model. The app stays usable while it loads: a small status line at the top of the chat counts the seconds and then reports how long it took. Do not force-quit.</td>
   </tr>
   <tr>
     <td>You need free space</td>
@@ -245,13 +245,13 @@
 
 <ul>
   <li>your iPhone model and iOS version;</li>
-  <li>the app version, shown in <em>&hellip;</em> &rarr; <em>About</em> (the supported version is 1.4.2, build 1);</li>
+  <li>the app version, shown in <em>&hellip;</em> &rarr; <em>About</em> (the supported version is 1.4.3, build 1);</li>
   <li>what you asked the model to do, and whether <em>Tools calling</em> or <em>Thinking</em> was enabled;</li>
   <li>the steps that reproduce the problem, and any message you saw on screen.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.4.2 (build 1) &middot; Help &amp; Support &middot; Last updated November 26, 2026<br>
+  <p>Pocket LLMG 1.4.3 (build 1) &middot; Help &amp; Support &middot; Last updated November 28, 2026<br>
   See also: <a href="index.html">Privacy Policy</a></p>
 </footer>
 
@@ -265,8 +265,8 @@
 <p>Pocket LLMG は、完全に端末上で動作する iPhone 向けの AI チャットアプリです。言語モデルはお使いのハードウェア上で動作し、アカウントもログインもクラウドサービスもなく、会話の内容が端末の外に出ることはありません。このページでは、アプリの使い方、制限事項、よくある問題の対処方法を説明します。</p>
 
 <table class="meta">
-  <tr><th>対象バージョン</th><td>1.4.2（build 1）</td></tr>
-  <tr><th>最終更新</th><td>2026年11月26日</td></tr>
+  <tr><th>対象バージョン</th><td>1.4.3（build 1）</td></tr>
+  <tr><th>最終更新</th><td>2026年11月28日</td></tr>
   <tr><th>プラットフォーム</th><td>iPhone、iOS 26.0 以降</td></tr>
   <tr><th>モデル</th><td>Gemma 4 E2B Instruct（テキスト専用、4bit）&mdash; 約 2.5&nbsp;GiB、ダウンロードは 1 回のみ</td></tr>
   <tr><th>インターネット接続</th><td>初回のモデルダウンロード時のみ必要です。以後は完全にオフラインで動作します。</td></tr>
@@ -328,7 +328,7 @@
 <p>ツールはローカルで動作するため、有効にしてもプライバシーには影響しません。ただし、モデルがツールを要求し、その結果を読み取る分だけ余分な処理が入るため、各返答は少し遅くなります。</p>
 
 <h3>Thinking</h3>
-<p>Thinking は、答える前に問題をじっくり考える、モデル内蔵の推論モードを有効にします。<strong>既定ではオフ</strong>です。体感できるほど遅くなり、後述する限られた返答の予算を一部消費するためです。設定は起動のたびに保持されます。この設定はモデルのセッション作成時に適用されるため、切り替えるとモデルが再読み込みされます。数秒間の「Loading model weights&hellip;」と短い全画面表示が入りますが、会話は保持されます。</p>
+<p>Thinking は、答える前に問題をじっくり考える、モデル内蔵の推論モードを有効にします。<strong>既定ではオフ</strong>です。体感できるほど遅くなり、後述する限られた返答の予算を一部消費するためです。設定は起動のたびに保持されます。この設定はモデルのセッション作成時に適用されるため、切り替えるとモデルが再読み込みされます。数秒間の読み込みが入ります（チャット上部の小さな表示に出ます）。会話は保持されます。</p>
 
 <div class="callout warn">
   <p><strong>組み合わせて使いたい 2 つの切り替え：</strong> 数値を含む質問をする場合は <em>Tools calling</em> をオンのままにし、モデルに手順を追って考えてほしい場合を除いて <em>Thinking</em> はオフのままにしてください。両者は独立しています。</p>
@@ -378,7 +378,7 @@
   </tr>
   <tr>
     <td>「Loading model weights&hellip;」が長く続く</td>
-    <td>約 2.5&nbsp;GiB の重みをメモリに読み込んでいます。初回の読み込みは、ダウンロード済みモデルの再読み込みより明らかに時間がかかります。画面が消えるまで待ち、強制終了しないでください。</td>
+    <td>約 2.5&nbsp;GiB の重みをメモリに読み込んでいます。初回の読み込みは、ダウンロード済みモデルの再読み込みより明らかに時間がかかります。読み込み中もアプリは使えます。チャット上部の小さな表示に経過秒数が出て、終わると所要時間が表示されます。強制終了しないでください。</td>
   </tr>
   <tr>
     <td>空き容量を確保したい</td>
@@ -445,13 +445,13 @@
 
 <ul>
   <li>お使いの iPhone の機種と iOS のバージョン</li>
-  <li>アプリのバージョン（<em>&hellip;</em> &rarr; <em>About</em> に表示。対応バージョンは 1.4.2、build 1 です）</li>
+  <li>アプリのバージョン（<em>&hellip;</em> &rarr; <em>About</em> に表示。対応バージョンは 1.4.3、build 1 です）</li>
   <li>モデルに依頼した内容、および <em>Tools calling</em> や <em>Thinking</em> が有効だったかどうか</li>
   <li>問題を再現する手順と、画面に表示されたメッセージ</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.4.2（build 1）&middot; ヘルプとサポート &middot; 最終更新 2026年11月26日<br>
+  <p>Pocket LLMG 1.4.3（build 1）&middot; ヘルプとサポート &middot; 最終更新 2026年11月28日<br>
   関連：<a href="index.html">プライバシーポリシー</a></p>
 </footer>
 
@@ -465,8 +465,8 @@
 <p>Pocket LLMG ist eine vollständig auf dem Gerät arbeitende KI-Chat-App für das iPhone. Das Sprachmodell läuft auf Ihrer eigenen Hardware: kein Konto, keine Anmeldung, kein Cloud-Dienst, und nichts von Ihren Gesprächen verlässt Ihr Gerät. Diese Seite erklärt, wie Sie die App bedienen, welche Grenzen sie hat und wie Sie häufige Probleme beheben.</p>
 
 <table class="meta">
-  <tr><th>Dokumentierte Version</th><td>1.4.2 (Build 1)</td></tr>
-  <tr><th>Zuletzt aktualisiert</th><td>26. November 2026</td></tr>
+  <tr><th>Dokumentierte Version</th><td>1.4.3 (Build 1)</td></tr>
+  <tr><th>Zuletzt aktualisiert</th><td>28. November 2026</td></tr>
   <tr><th>Plattform</th><td>iPhone, iOS 26.0 oder neuer</td></tr>
   <tr><th>Modell</th><td>Gemma 4 E2B Instruct (nur Text, 4 Bit) &mdash; etwa 2,5&nbsp;GiB, einmaliger Download</td></tr>
   <tr><th>Internet erforderlich</th><td>Nur für den ersten Modell-Download. Danach vollständig offline.</td></tr>
@@ -528,7 +528,7 @@
 <p>Die Werkzeuge laufen lokal, die Aktivierung beeinträchtigt also den Datenschutz nicht. Sie machen jede Antwort etwas langsamer, weil das Modell eine zusätzliche Runde benötigt, um das Werkzeug anzufordern und das Ergebnis zu lesen.</p>
 
 <h3>Thinking</h3>
-<p>Thinking aktiviert den eingebauten Denkmodus des Modells, in dem es ein Problem durcharbeitet, bevor es antwortet. Er ist <strong>standardmäßig aus</strong>, weil er spürbar langsamer ist und einen Teil desselben begrenzten Antwortbudgets verbraucht, das weiter unten beschrieben wird. Ihre Wahl bleibt über Neustarts hinweg erhalten. Da die Einstellung beim Erstellen der Modellsitzung angewendet wird, lädt ein Umschalten das Modell neu &mdash; rechnen Sie mit einigen Sekunden &bdquo;Loading model weights&hellip;&ldquo; und einer kurzen Vollbildanzeige. Ihr Gespräch bleibt über das Neuladen hinweg erhalten.</p>
+<p>Thinking aktiviert den eingebauten Denkmodus des Modells, in dem es ein Problem durcharbeitet, bevor es antwortet. Er ist <strong>standardmäßig aus</strong>, weil er spürbar langsamer ist und einen Teil desselben begrenzten Antwortbudgets verbraucht, das weiter unten beschrieben wird. Ihre Wahl bleibt über Neustarts hinweg erhalten. Da die Einstellung beim Erstellen der Modellsitzung angewendet wird, lädt ein Umschalten das Modell neu &mdash; rechnen Sie mit einigen Sekunden Ladezeit; eine kleine Statuszeile oben im Chat zeigt sie an. Ihr Gespräch bleibt über das Neuladen hinweg erhalten.</p>
 
 <div class="callout warn">
   <p><strong>Zwei Schalter, die Sie kombinieren können:</strong> Lassen Sie <em>Tools calling</em> aktiv, wenn Sie Fragen mit Zahlen stellen, und lassen Sie <em>Thinking</em> aus, wenn Sie nicht ausdrücklich möchten, dass das Modell Schritt für Schritt denkt. Beide sind unabhängig.</p>
@@ -578,7 +578,7 @@
   </tr>
   <tr>
     <td>&bdquo;Loading model weights&hellip;&ldquo; dauert scheinbar lange</td>
-    <td>Die App lädt rund 2,5&nbsp;GiB Gewichte in den Speicher. Ein Kaltstart dauert deutlich länger als das Neuladen eines bereits heruntergeladenen Modells. Warten Sie, bis die Anzeige verschwindet; beenden Sie die App nicht gewaltsam.</td>
+    <td>Die App lädt rund 2,5&nbsp;GiB Gewichte in den Speicher. Ein Kaltstart dauert deutlich länger als das Neuladen eines bereits heruntergeladenen Modells. Die App bleibt während des Ladens bedienbar: eine kleine Statuszeile oben im Chat zählt die Sekunden und nennt danach die Dauer. Beenden Sie die App nicht gewaltsam.</td>
   </tr>
   <tr>
     <td>Sie benötigen freien Speicher</td>
@@ -645,13 +645,13 @@
 
 <ul>
   <li>Ihr iPhone-Modell und die iOS-Version;</li>
-  <li>die App-Version, zu sehen unter <em>&hellip;</em> &rarr; <em>About</em> (die unterstützte Version ist 1.4.2, Build 1);</li>
+  <li>die App-Version, zu sehen unter <em>&hellip;</em> &rarr; <em>About</em> (die unterstützte Version ist 1.4.3, Build 1);</li>
   <li>was Sie vom Modell verlangt haben und ob <em>Tools calling</em> oder <em>Thinking</em> aktiv war;</li>
   <li>die Schritte, mit denen sich das Problem reproduzieren lässt, und jede Meldung, die Sie auf dem Bildschirm gesehen haben.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.4.2 (Build 1) &middot; Hilfe &amp; Support &middot; Zuletzt aktualisiert am 26. November 2026<br>
+  <p>Pocket LLMG 1.4.3 (Build 1) &middot; Hilfe &amp; Support &middot; Zuletzt aktualisiert am 28. November 2026<br>
   Siehe auch: <a href="index.html">Datenschutzerklärung</a></p>
 </footer>
 
@@ -665,8 +665,8 @@
 <p>Pocket LLMG est une application de conversation par IA entièrement embarquée pour iPhone. Le modèle de langage s&rsquo;exécute sur votre propre matériel&nbsp;: aucun compte, aucune connexion, aucun service cloud, et rien de vos conversations ne quitte votre appareil. Cette page explique comment utiliser l&rsquo;application, quelles sont ses limites et comment résoudre les problèmes courants.</p>
 
 <table class="meta">
-  <tr><th>Version documentée</th><td>1.4.2 (build 1)</td></tr>
-  <tr><th>Dernière mise à jour</th><td>26 novembre 2026</td></tr>
+  <tr><th>Version documentée</th><td>1.4.3 (build 1)</td></tr>
+  <tr><th>Dernière mise à jour</th><td>28 novembre 2026</td></tr>
   <tr><th>Plateforme</th><td>iPhone, iOS 26.0 ou version ultérieure</td></tr>
   <tr><th>Modèle</th><td>Gemma 4 E2B Instruct (texte uniquement, 4 bits) &mdash; environ 2,5&nbsp;GiB, téléchargé une seule fois</td></tr>
   <tr><th>Internet nécessaire</th><td>Uniquement pour le premier téléchargement du modèle. Entièrement hors ligne ensuite.</td></tr>
@@ -728,7 +728,7 @@
 <p>Les outils s&rsquo;exécutent localement&nbsp;: les activer ne change rien à la confidentialité. Les activer ralentit légèrement chaque réponse, car le modèle a besoin d&rsquo;un tour supplémentaire pour demander l&rsquo;outil puis lire son résultat.</p>
 
 <h3>Thinking</h3>
-<p>Thinking active le mode de raisonnement intégré du modèle, dans lequel il travaille un problème avant de répondre. Il est <strong>désactivé par défaut</strong>, car il est nettement plus lent et consomme une partie du budget de réponse limité décrit ci-dessous. Votre choix est mémorisé entre les lancements. Comme le réglage est appliqué à la création de la session du modèle, le basculer recharge le modèle &mdash; comptez quelques secondes de &laquo;&nbsp;Loading model weights&hellip;&nbsp;&raquo; et un bref écran plein format. Votre conversation est conservée pendant le rechargement.</p>
+<p>Thinking active le mode de raisonnement intégré du modèle, dans lequel il travaille un problème avant de répondre. Il est <strong>désactivé par défaut</strong>, car il est nettement plus lent et consomme une partie du budget de réponse limité décrit ci-dessous. Votre choix est mémorisé entre les lancements. Comme le réglage est appliqué à la création de la session du modèle, le basculer recharge le modèle &mdash; comptez quelques secondes de chargement&nbsp;; une petite ligne d&rsquo;état en haut de la conversation l&rsquo;indique. Votre conversation est conservée pendant le rechargement.</p>
 
 <div class="callout warn">
   <p><strong>Deux options à combiner&nbsp;:</strong> laissez <em>Tools calling</em> activé si vous posez des questions avec des chiffres, et laissez <em>Thinking</em> désactivé, sauf si vous voulez réellement que le modèle raisonne étape par étape. Les deux sont indépendantes.</p>
@@ -778,7 +778,7 @@
   </tr>
   <tr>
     <td>&laquo;&nbsp;Loading model weights&hellip;&nbsp;&raquo; semble très long</td>
-    <td>L&rsquo;application charge environ 2,5&nbsp;GiB de poids en mémoire. Un chargement à froid est nettement plus long qu&rsquo;un rechargement d&rsquo;un modèle déjà téléchargé. Attendez la disparition de l&rsquo;écran&nbsp;; ne forcez pas la fermeture.</td>
+    <td>L&rsquo;application charge environ 2,5&nbsp;GiB de poids en mémoire. Un chargement à froid est nettement plus long qu&rsquo;un rechargement d&rsquo;un modèle déjà téléchargé. L&rsquo;app reste utilisable pendant le chargement&nbsp;: une petite ligne d&rsquo;état en haut de la conversation compte les secondes, puis indique la durée totale. Ne forcez pas la fermeture.</td>
   </tr>
   <tr>
     <td>Vous avez besoin d&rsquo;espace libre</td>
@@ -845,13 +845,13 @@
 
 <ul>
   <li>le modèle de votre iPhone et la version d&rsquo;iOS&nbsp;;</li>
-  <li>la version de l&rsquo;application, visible dans <em>&hellip;</em> &rarr; <em>About</em> (la version prise en charge est la 1.4.2, build 1)&nbsp;;</li>
+  <li>la version de l&rsquo;application, visible dans <em>&hellip;</em> &rarr; <em>About</em> (la version prise en charge est la 1.4.3, build 1)&nbsp;;</li>
   <li>ce que vous avez demandé au modèle, et si <em>Tools calling</em> ou <em>Thinking</em> était activé&nbsp;;</li>
   <li>les étapes qui reproduisent le problème, ainsi que tout message affiché à l&rsquo;écran.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.4.2 (build 1) &middot; Aide et assistance &middot; Dernière mise à jour le 26 novembre 2026<br>
+  <p>Pocket LLMG 1.4.3 (build 1) &middot; Aide et assistance &middot; Dernière mise à jour le 28 novembre 2026<br>
   Voir aussi&nbsp;: <a href="index.html">Politique de confidentialité</a></p>
 </footer>
 
@@ -865,8 +865,8 @@
 <p>Pocket LLMG es una aplicación de chat con IA totalmente local para iPhone. El modelo de lenguaje se ejecuta en su propio hardware: sin cuenta, sin inicio de sesión, sin servicio en la nube, y nada de sus conversaciones sale de su dispositivo. Esta página explica cómo usar la aplicación, cuáles son sus límites y cómo resolver los problemas habituales.</p>
 
 <table class="meta">
-  <tr><th>Versión documentada</th><td>1.4.2 (compilación 1)</td></tr>
-  <tr><th>Última actualización</th><td>26 de noviembre de 2026</td></tr>
+  <tr><th>Versión documentada</th><td>1.4.3 (compilación 1)</td></tr>
+  <tr><th>Última actualización</th><td>28 de noviembre de 2026</td></tr>
   <tr><th>Plataforma</th><td>iPhone, iOS 26.0 o posterior</td></tr>
   <tr><th>Modelo</th><td>Gemma 4 E2B Instruct (solo texto, 4 bits) &mdash; unos 2,5&nbsp;GiB, se descarga una sola vez</td></tr>
   <tr><th>Internet necesario</th><td>Solo para la primera descarga del modelo. Totalmente sin conexión después.</td></tr>
@@ -928,7 +928,7 @@
 <p>Las herramientas se ejecutan localmente, así que activarlas no afecta a la privacidad. Activarlas hace que cada respuesta sea algo más lenta, porque el modelo necesita una ronda adicional para solicitar la herramienta y leer su resultado.</p>
 
 <h3>Thinking</h3>
-<p>Thinking activa el modo de razonamiento integrado del modelo, en el que analiza un problema antes de responder. Está <strong>desactivado de forma predeterminada</strong> porque es notablemente más lento y consume parte del mismo presupuesto limitado de respuesta que se describe más abajo. Su elección se recuerda entre inicios. Como el ajuste se aplica al crear la sesión del modelo, cambiarlo recarga el modelo: cuente con unos segundos de &laquo;Loading model weights&hellip;&raquo; y una breve pantalla completa. Su conversación se conserva durante la recarga.</p>
+<p>Thinking activa el modo de razonamiento integrado del modelo, en el que analiza un problema antes de responder. Está <strong>desactivado de forma predeterminada</strong> porque es notablemente más lento y consume parte del mismo presupuesto limitado de respuesta que se describe más abajo. Su elección se recuerda entre inicios. Como el ajuste se aplica al crear la sesión del modelo, cambiarlo recarga el modelo: cuente con unos segundos de carga; una pequeña línea de estado en la parte superior del chat lo muestra. Su conversación se conserva durante la recarga.</p>
 
 <div class="callout warn">
   <p><strong>Dos opciones que quizá quiera combinar:</strong> deje <em>Tools calling</em> activado si hace preguntas con números, y deje <em>Thinking</em> desactivado salvo que quiera específicamente que el modelo razone paso a paso. Ambas son independientes.</p>
@@ -978,7 +978,7 @@
   </tr>
   <tr>
     <td>&laquo;Loading model weights&hellip;&raquo; parece tardar mucho</td>
-    <td>La aplicación está cargando unos 2,5&nbsp;GiB de pesos en memoria. Una carga en frío tarda bastante más que una recarga de un modelo ya descargado. Espere a que desaparezca la pantalla; no fuerce el cierre.</td>
+    <td>La aplicación está cargando unos 2,5&nbsp;GiB de pesos en memoria. Una carga en frío tarda bastante más que una recarga de un modelo ya descargado. La app sigue siendo utilizable mientras carga: una pequeña línea de estado en la parte superior del chat cuenta los segundos y, al terminar, indica cuánto tardó. No fuerce el cierre.</td>
   </tr>
   <tr>
     <td>Necesita espacio libre</td>
@@ -1045,13 +1045,13 @@
 
 <ul>
   <li>el modelo de su iPhone y la versión de iOS;</li>
-  <li>la versión de la aplicación, que aparece en <em>&hellip;</em> &rarr; <em>About</em> (la versión admitida es la 1.4.2, compilación 1);</li>
+  <li>la versión de la aplicación, que aparece en <em>&hellip;</em> &rarr; <em>About</em> (la versión admitida es la 1.4.3, compilación 1);</li>
   <li>qué le pidió al modelo y si <em>Tools calling</em> o <em>Thinking</em> estaba activado;</li>
   <li>los pasos que reproducen el problema y cualquier mensaje que viera en pantalla.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.4.2 (compilación 1) &middot; Ayuda y soporte &middot; Última actualización: 26 de noviembre de 2026<br>
+  <p>Pocket LLMG 1.4.3 (compilación 1) &middot; Ayuda y soporte &middot; Última actualización: 28 de noviembre de 2026<br>
   Véase también: <a href="index.html">Política de privacidad</a></p>
 </footer>
 
@@ -1065,8 +1065,8 @@
 <p>Pocket LLMG è un&rsquo;app di chat con IA che funziona interamente sul dispositivo, per iPhone. Il modello linguistico viene eseguito sul tuo hardware: nessun account, nessun accesso, nessun servizio cloud e nulla delle tue conversazioni lascia il dispositivo. Questa pagina spiega come usare l&rsquo;app, quali sono i suoi limiti e come risolvere i problemi più comuni.</p>
 
 <table class="meta">
-  <tr><th>Versione documentata</th><td>1.4.2 (build 1)</td></tr>
-  <tr><th>Ultimo aggiornamento</th><td>26 novembre 2026</td></tr>
+  <tr><th>Versione documentata</th><td>1.4.3 (build 1)</td></tr>
+  <tr><th>Ultimo aggiornamento</th><td>28 novembre 2026</td></tr>
   <tr><th>Piattaforma</th><td>iPhone, iOS 26.0 o successivo</td></tr>
   <tr><th>Modello</th><td>Gemma 4 E2B Instruct (solo testo, 4 bit) &mdash; circa 2,5&nbsp;GiB, scaricato una sola volta</td></tr>
   <tr><th>Internet necessario</th><td>Solo per il primo download del modello. Poi completamente offline.</td></tr>
@@ -1128,7 +1128,7 @@
 <p>Gli strumenti vengono eseguiti localmente, quindi attivarli non incide sulla privacy. Attivarli rende ogni risposta un po&rsquo; più lenta, perché il modello impiega un giro in più per richiedere lo strumento e leggerne il risultato.</p>
 
 <h3>Thinking</h3>
-<p>Thinking attiva la modalità di ragionamento integrata del modello, in cui elabora un problema prima di rispondere. È <strong>disattivata per impostazione predefinita</strong> perché è sensibilmente più lenta e consuma parte dello stesso budget di risposta limitato descritto di seguito. La tua scelta viene ricordata tra un avvio e l&rsquo;altro. Poiché l&rsquo;impostazione viene applicata al momento della creazione della sessione del modello, cambiarla ricarica il modello: aspettati qualche secondo di &laquo;Loading model weights&hellip;&raquo; e una breve schermata a tutto schermo. La conversazione viene conservata durante la ricarica.</p>
+<p>Thinking attiva la modalità di ragionamento integrata del modello, in cui elabora un problema prima di rispondere. È <strong>disattivata per impostazione predefinita</strong> perché è sensibilmente più lenta e consuma parte dello stesso budget di risposta limitato descritto di seguito. La tua scelta viene ricordata tra un avvio e l&rsquo;altro. Poiché l&rsquo;impostazione viene applicata al momento della creazione della sessione del modello, cambiarla ricarica il modello: aspettati qualche secondo di caricamento; una piccola riga di stato in alto nella chat lo mostra. La conversazione viene conservata durante la ricarica.</p>
 
 <div class="callout warn">
   <p><strong>Due opzioni che potresti voler combinare:</strong> lascia attivo <em>Tools calling</em> se fai domande con numeri, e lascia disattivato <em>Thinking</em> a meno che tu non voglia specificamente che il modello ragioni passo per passo. Le due opzioni sono indipendenti.</p>
@@ -1178,7 +1178,7 @@
   </tr>
   <tr>
     <td>&laquo;Loading model weights&hellip;&raquo; sembra durare molto</td>
-    <td>L&rsquo;app sta caricando in memoria circa 2,5&nbsp;GiB di pesi. Un caricamento a freddo richiede molto più tempo del ricaricamento di un modello già scaricato. Attendi che la schermata scompaia; non forzare la chiusura.</td>
+    <td>L&rsquo;app sta caricando in memoria circa 2,5&nbsp;GiB di pesi. Un caricamento a freddo richiede molto più tempo del ricaricamento di un modello già scaricato. L&rsquo;app resta utilizzabile durante il caricamento: una piccola riga di stato in alto nella chat conta i secondi e poi indica quanto è durato. Non forzare la chiusura.</td>
   </tr>
   <tr>
     <td>Ti serve spazio libero</td>
@@ -1245,13 +1245,13 @@
 
 <ul>
   <li>il modello del tuo iPhone e la versione di iOS;</li>
-  <li>la versione dell&rsquo;app, visibile in <em>&hellip;</em> &rarr; <em>About</em> (la versione supportata è la 1.4.2, build 1);</li>
+  <li>la versione dell&rsquo;app, visibile in <em>&hellip;</em> &rarr; <em>About</em> (la versione supportata è la 1.4.3, build 1);</li>
   <li>cosa hai chiesto al modello e se <em>Tools calling</em> o <em>Thinking</em> era attivo;</li>
   <li>i passaggi che riproducono il problema e qualsiasi messaggio visto sullo schermo.</li>
 </ul>
 
 <footer>
-  <p>Pocket LLMG 1.4.2 (build 1) &middot; Assistenza e supporto &middot; Ultimo aggiornamento 26 novembre 2026<br>
+  <p>Pocket LLMG 1.4.3 (build 1) &middot; Assistenza e supporto &middot; Ultimo aggiornamento 28 novembre 2026<br>
   Vedi anche: <a href="index.html">Informativa sulla privacy</a></p>
 </footer>
 
